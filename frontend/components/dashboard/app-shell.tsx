@@ -82,7 +82,13 @@ function Navigation({ onNavigate }: { onNavigate?: () => void }) {
   );
 }
 
-export function AppShell({ children }: { children: ReactNode }) {
+export function AppShell({
+  children,
+  localOnly = false,
+}: {
+  children: ReactNode;
+  localOnly?: boolean;
+}) {
   return (
     <div className="min-h-screen lg:grid lg:grid-cols-[256px_1fr]">
       <aside className="fixed inset-y-0 left-0 z-30 hidden w-64 border-r bg-sidebar lg:flex lg:flex-col">
@@ -136,7 +142,7 @@ export function AppShell({ children }: { children: ReactNode }) {
             Market intelligence console
           </div>
           <div className="flex items-center gap-3">
-            <AuthControls />
+            <AuthControls localOnly={localOnly} />
             <ThemeToggle />
           </div>
         </header>
@@ -148,8 +154,8 @@ export function AppShell({ children }: { children: ReactNode }) {
   );
 }
 
-function AuthControls() {
-  if (process.env.NEXT_PUBLIC_ALPHALENS_LOCAL_ONLY === "true") {
+function AuthControls({ localOnly }: { localOnly: boolean }) {
+  if (localOnly) {
     return (
       <div className="flex items-center gap-2">
         <span className="rounded-md border border-amber-400/30 px-3 py-1.5 text-xs text-amber-200">Local owner mode</span>

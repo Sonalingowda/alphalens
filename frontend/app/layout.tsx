@@ -29,7 +29,7 @@ export default function RootLayout({
       <body>
         {localOnly ? (
           <TooltipProvider>
-            <AppShell>{children}</AppShell>
+            <AppShell localOnly>{children}</AppShell>
           </TooltipProvider>
         ) : (
           <ClerkProvider>

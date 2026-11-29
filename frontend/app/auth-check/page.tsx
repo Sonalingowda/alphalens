@@ -21,6 +21,36 @@ type CheckState =
   | { kind: "error"; message: string };
 
 export default function AuthCheckPage() {
+  if (process.env.NEXT_PUBLIC_ALPHALENS_LOCAL_ONLY === "true") {
+    return <LocalAuthCheckPage />;
+  }
+  return <ClerkAuthCheckPage />;
+}
+
+function LocalAuthCheckPage() {
+  return (
+    <>
+      <PageHeader
+        eyebrow="Owner verification"
+        title="Local owner access"
+        description="This isolated loopback mode is authenticated by the local owner session, not Clerk."
+      />
+      <Card className="max-w-2xl bg-card/95">
+        <CardHeader>
+          <CardTitle>Local authentication boundary</CardTitle>
+        </CardHeader>
+        <CardContent className="space-y-4 text-sm">
+          <p className="text-emerald-400">Authenticated by the loopback-only owner session.</p>
+          <p className="text-muted-foreground">
+            Clerk authentication is intentionally not loaded in local owner mode.
+          </p>
+        </CardContent>
+      </Card>
+    </>
+  );
+}
+
+function ClerkAuthCheckPage() {
   const { getToken, isLoaded, isSignedIn } = useAuth();
   const [state, setState] = useState<CheckState>({ kind: "idle" });
 
