@@ -1,0 +1,199 @@
+# AlphaLens Master Handover
+
+Checkpoint: 2026-11-25, Asia/Kolkata
+Status: recovery and development stopped; production certification not started.
+
+## Operating constraints
+
+- Preserve AlphaLens source, uncommitted work, databases, research, evidence, backups, and Docker metadata.
+- Protect ShadowSwap, AI Blackbox, Peakcut, VerifyX, Canary, and unrelated projects.
+- No root credentials, credential disclosure, force-pushes, destructive database operations, architecture redesign, paid cloud resources, or unapproved uploads.
+- The repository operating manual remains authoritative: one approved phase at a time, chronological research validation, auditable/reproducible evidence, and explicit human review for semantic ambiguity.
+
+## Completed work and decisions
+
+### Storage and cleanup
+
+- Audited Colima, Lima, Docker Desktop, AlphaLens repositories, dependency trees, databases, research, and evidence.
+- Permanently removed only previously approved reproducible dependency trees and temporary recovery artifacts moved to Trash. The entire macOS Trash was not emptied.
+- Removed approximately 1.3 GiB of approved dependency material. Original virtual disks, databases, source, evidence, backups, and unrelated projects were preserved.
+- The 30–45 GiB target was not safely achievable because Colima remains stopped and its Docker storage contains unique persistent data.
+
+### AWS and S3
+
+- IAM Identity Center profiles: alphalens-admin for administrative setup and alphalens-backup for backup operations. Neither used root credentials.
+- Permission set created and verified: AlphaLensBackupOperator.
+- Existing destination: bucket alphalens-backup-853257230746-ap-south-1, region ap-south-1, prefix alphalens/.
+- Bucket controls: versioning enabled, SSE-S3 AES256 default encryption, public access blocked, BucketOwnerEnforced, TLS-only policy.
+- Migrated and checksum-verified 32 existing backup/research files, initially totaling 98,899,170 bytes.
+- Removed only the exact 14-version placeholder-key upload after corrected objects were verified.
+- Current S3 checkpoint: 37 objects, 115,060,193 bytes.
+- Verified encrypted upload/download checksum equality, unencrypted upload denial, outside-prefix list denial, and backup-role deletion/admin restrictions.
+- No AWS upload occurred in the final checkpoint.
+
+### Database backup and restore
+
+Previously verified isolated PostgreSQL restores:
+
+- alphalens-production-0040-20261005.dump: 65 application tables.
+- alphalens-production-pre-release-20261003.dump: 64 application tables.
+- local-alphalens-postgres-1-20261008.sql.gz: 59 application tables and one Alembic version row.
+- PostgreSQL 18 dump conversion used pg_restore 18.6; only unsupported transaction_timeout was filtered. SQL restore filtering was limited to isolated role/database creation.
+- Restore clusters were isolated, stopped, and temporary directories removed.
+- The pre-existing Homebrew PostgreSQL server was never used as a restore target.
+
+### Private recovery artifacts
+
+- Private S3 repository-recovery prefix: alphalens/repository-recovery/20261124T182956Z/.
+- Tracked diff patch: 14,645,704 bytes.
+- Untracked source archive: 1,504,643 bytes.
+- Manifest: 315 bytes.
+- Reconstruction passed: patch applied cleanly; 53 untracked entries and 668 reconstructed files verified.
+- Screening excluded .env*, databases, evidence, research, backups, patches, compose files where appropriate, and Canary content. Secret values were never printed or uploaded.
+
+### Canonical repository
+
+- Canonical base selected by evidence: /Users/sonalingowda/alphalens-rebuild-20261105, commit 3697f6d65ad42935cfbcce25dd318c7f7bfb9793.
+- Basis: newer verified readiness, historical opportunity, feed-status, abort/isolation, and local-runtime behavior supported by architecture docs, Git history, and tests.
+- Older local dashboard/feed behavior conflicts semantically with the newer implementation and was preserved privately rather than merged by guesswork.
+- GitHub recovery branch: recovery/source-reconciliation-20261125.
+- Public recovery commit: 4936d549d52ad9321b1d7415e7aa747a03292a86.
+- Canonical focused tests: 2 files, 15 passed. Active local tests under Node 22: 2 files, 12 passed.
+
+## Offline Colima ext4 recovery
+
+Original disk: /Users/sonalingowda/.colima/_lima/_disks/colima/datadisk.
+
+Successful read-only method:
+
+- hdiutil attach -nomount -readonly -imagekey diskimage-class=CRawDiskImage <datadisk>
+- gpt -r show -l <datadisk>
+- /opt/homebrew/opt/e2fsprogs/sbin/debugfs -R 'stats' /dev/disk5s1
+- /opt/homebrew/opt/e2fsprogs/sbin/e2fsck -n /dev/disk5s1
+- hdiutil detach /dev/disk5
+
+Results:
+
+- GPT partition 1 begins at sector 2048 and appeared as /dev/disk5s1.
+- ext4 label: lima-colima; recorded last mount: /var/lib/containerd.
+- Approximately 38.7 GiB used and 2.2 GiB free in the ext4 filesystem.
+- Filesystem reported three historical errors and a free-block mismatch.
+- e2fsck -n was read-only; no repair was run.
+- Docker daemon and application containers were never started.
+- Every read-only attachment was ejected.
+
+## PostgreSQL volume inventory
+
+All paths are inside the original image under /docker/volumes/.../_data. Sizes are logical file totals measured by read-only debugfs; temporary extracted allocation was measured sequentially and then removed.
+
+| Volume path | Version | Logical size |
+|---|---:|---:|
+| /docker/volumes/alphalens_postgres_data/_data | 16 | 100,581,155 bytes |
+| /docker/volumes/alphalens_research_20261001_pgdata/_data | 16 | 68,534,057 bytes |
+| /docker/volumes/alphalens-demo_postgres_data/_data | 16 | 217,481,089 bytes |
+| /docker/volumes/alphalens-localhost-20261022-postgres-data/_data | 16 | 70,614,913 bytes |
+| /docker/volumes/alphalens-ops-20261024_alphalens_ops_postgres_20261024/_data | 16 | 90,931,951 bytes |
+| /docker/volumes/alphalens-rehearsal-postgres-20261112-data/_data | 16 | 298,529,036 bytes |
+| Total |  | 846,672,201 bytes / approximately 807.5 MiB |
+
+All six PostgreSQL system identifiers were distinct. No exact duplicate cluster was proven. Names indicate separate production, research, demo, localhost, operations, and rehearsal environments.
+
+## PostgreSQL locale blocker
+
+The raw clusters contain Linux locale metadata such as en_US.utf8. macOS provides en_US.UTF-8 but does not recognize the exact stored name. PostgreSQL therefore rejects connections with database locale is incompatible with operating system.
+
+The extracted copy was tested with config_file=/dev/null and a loopback-only Unix socket. No catalog workaround was applied because changing locale metadata could alter database semantics. The original image was never changed.
+
+## Tools and versions
+
+- macOS 26.6-arm64, Apple Silicon.
+- Homebrew 7.0.16.
+- Colima 0.10.3.
+- Lima 2.2.0.
+- Docker client 29.6.2; context colima; daemon not started.
+- e2fsprogs/debugfs 1.47.4; approximately 7.8 MiB installed.
+- Node 22.23.5; approximately 57 MiB for the formula plus dependencies.
+- Initial Node runtime 20.20.0 was incompatible with the frontend tooling.
+- PostgreSQL 16.12 Homebrew; pg_restore 18.6.
+
+## Current repository and protected resources
+
+- Active repository: /Users/sonalingowda/Downloads/alphalens.
+- Branch: release/railway-0f7f460.
+- HEAD: ac298508fc55c8c53756caf68d78ef3d48aff3e3.
+- Existing uncommitted/untracked work remains untouched, including source, research/evidence documents, backend tests, frontend changes, and canary_repo/.
+- Colima primary disk: /Users/sonalingowda/.colima/_lima/_disks/colima/datadisk, approximately 37 GiB actual usage.
+- Colima boot disk: /Users/sonalingowda/.colima/_lima/colima/disk, approximately 1.5 GiB actual usage.
+- Lima forensic disk: /Users/sonalingowda/.lima/alphalens-ext4-forensic-20261105t1705/disk, approximately 2.5 GiB.
+- Docker Desktop raw disk: /Users/sonalingowda/Library/Containers/com.docker.docker/Data/vms/0/data/Docker.raw, approximately 5.1 GiB.
+- Local backups: /Users/sonalingowda/alphalens-backups, approximately 77 MiB.
+- ShadowSwap, AI Blackbox, Peakcut, VerifyX, Canary, and unrelated projects were not modified.
+
+## Financial status
+
+- No EC2, EBS, snapshot, NAT gateway, subscription, reserved instance, or other temporary recovery infrastructure was created.
+- The AWS budget remains $10/month; no alert subscribers are configured.
+- Cost Explorer showed effectively zero current service usage, with only negligible S3/data-transfer metering.
+- The billing console reported promotional credits, but eligibility and expiration were not independently available through the authenticated APIs. Treat them as unavailable for planning.
+- No new financial commitment was made. AWS budgets are not hard spending limits.
+
+## Final process state
+
+- No recovery disk is attached.
+- No temporary recovery PostgreSQL server, pg_ctl, debugfs, hdiutil, Lima, Colima, or Docker recovery process remains running.
+- A pre-existing Homebrew PostgreSQL 16 server remains at /opt/homebrew/var/postgresql@16; it was not created by recovery and was not stopped.
+- Docker com.docker.vmnetd remains as a system helper; the Docker daemon and application containers were not started.
+- Temporary extraction and restore directories were removed only after failed/verified use. Original disks and backups remain.
+- Current Mac free space: approximately 4.8 GiB.
+
+## Exact next steps for tomorrow
+
+1. Read this document and ALPHALENS_RECOVERY_PROGRESS_20261125.md; do not repeat AWS setup, S3 migration, checksum verification, or historical restore tests.
+2. Obtain explicit approval before starting any Linux runtime or copying raw database data again.
+3. Preferred path: an isolated free Linux environment with PostgreSQL 16 and the matching en_US.utf8 locale, no Docker daemon, and no external network.
+4. Extract one volume at a time, run logical dumps, checksum them, restore into separate PostgreSQL 16 clusters, and compare database/table/row counts and Alembic heads.
+5. Compare system identifiers and logical contents before classifying duplicates or disposable data.
+6. Keep conflicting dashboard implementations private until semantic review is documented.
+7. Use Node 22 for frontend commands; do not install dependencies into the dirty active repository without approval.
+8. Do not reclaim Colima, Lima, Docker Desktop, or database storage until durable recovery is independently verified.
+9. Do not begin final production certification.
+
+## Known verified checksums
+
+- alphalens/research/evidence/expected_move_ridge_artifact.json: 58dd74d495fd4a634efdc7710be1aa590ee3e4538d3a010bdc8d74a6047ad491.
+- alphalens/research/evidence/expected_move_binance_btcusdt_5m.json: f17dfdab0dfcaa1e24508d9484942eee6677c2e56ddb96869ce774e85ca80fbc.
+- Corrected migration manifest: alphalens/manifests/corrected-20261124T180340Z.tsv.
+- Repository reconstruction manifest: alphalens/repository-recovery/20261124T182956Z/alphalens-current-recovery-20261124T182956Z.tsv.
+
+This handover contains no credentials, secret values, private keys, environment values, or database contents.
+
+## Autonomous mission checkpoint — 2026-11-25
+
+- Reused prior recovery evidence: six PostgreSQL clusters, 21 logical dumps, fresh-cluster restore verification, and existing AWS backup verification were not repeated.
+- Added `ALPHALENS_DATABASE_RECOVERY_MANIFEST_20261125.sha256` with the exact 21 dump locations relative to `/Users/sonalingowda/alphalens-recovery-20261125` and their SHA-256 values.
+- Current free space is approximately 6.3 GiB, versus approximately 5.6 GiB at this mission’s start. Original Colima, Lima, and Docker virtual disks remain preserved; no unverified unique data was deleted.
+- Recovery branch `recovery/source-reconciliation-20261125` remains the canonical consolidated recovery branch at `4936d549d52ad9321b1d7415e7aa747a03292a86`; active dirty work was not reset or merged over.
+- Repaired stale local pipeline harness lifecycle imports in `backend/scripts/run_live_ingestion_pipeline.py` and `backend/scripts/run_memory_pipeline.py`.
+- Backend, frontend, and real-data in-memory pipeline checks passed. Final production certification remains explicitly prohibited and was not started.
+- Full evidence and remaining blockers are in `ALPHALENS_AUTONOMOUS_EXECUTION_REPORT_20261125.md`.
+
+## Source preservation checkpoint — 2026-11-29
+
+- Publishable application code and tests were committed on `recovery/source-preservation-20261129`; exact commit and remote verification are recorded in the GitHub checkpoint report below.
+- All other modified and untracked work remains local and untouched. Excluded categories: private research/provenance/evidence, recovery and storage reports/manifests, generated validation results, expected-move research script, environment examples/configuration, patch files, and the nested `canary_repo/`.
+- Remaining tasks: (1) owner review of source-preservation commit, (2) separately review private work for future disposition, (3) establish independent physical recovery storage, (4) verify database-backed E2E on a disposable PostgreSQL target, (5) resolve dashboard semantic conflicts with explicit review, and (6) perform production certification only after explicit owner approval.
+- No force-push, deployment, cloud spend, deletion, or production certification occurred.
+
+## Canonical source reconciliation checkpoint — 2026-11-29
+
+- Dedicated integration branch created from canonical baseline `4936d549d52ad9321b1d7415e7aa747a03292a86`: `integration/source-reconciliation-20261129`.
+- Reconciliation source was limited to recovered commit `1ae050c52f551880112e1ad1379d2db8154ae174`. The 21-file comparison was screened individually; newer dashboard rail/history/readiness contracts and lifecycle-safe polling were retained.
+- Effective source delta on the canonical baseline: pipeline harness wiring in `backend/scripts/run_live_ingestion_pipeline.py` and `backend/scripts/run_memory_pipeline.py`, recovered expected-move validation source and strict close-price checks, the engineering fixture identity label, and frontend transient-detail regression coverage. The remaining recovered files were already equivalent or were resolved to canonical implementations.
+- Backend regression: **PASS** — `1003 passed, 30 skipped, 502 subtests passed`; two dependency deprecation warnings remain.
+- Frontend regression: **PASS** — `8 test files passed, 41 tests passed`; TypeScript `typecheck` **PASS**.
+- PostgreSQL repository integration: **PASS** — 3 tests passed against isolated local PostgreSQL on private port 55459.
+- Database-backed real-data E2E: **PASS** — Binance public REST supplied 1,000 BTCUSDT 5-minute candles; 1,000 `MarketSnapshot` aggregates persisted; newest completed snapshot was read back by `/markets/live` with `complete: true`, provenance, and `available_at=2026-11-29T10:55:00.999Z`; all 15 real-data pipeline stages completed through opportunity detail.
+- Runtime/API checks: **PASS** — readiness reported PostgreSQL, Redis, and schema ready; frontend `/local-login` returned HTTP 200; opportunities endpoint returned a valid empty assessment-only feed without fabricated records.
+- Limitation: the standalone real-data verification runner uses PostgreSQL for market snapshots and in-memory repositories for downstream pipeline artifacts. This was recorded rather than represented as full downstream PostgreSQL persistence.
+- Concrete failures fixed during reconciliation: missing recovered expected-move script, non-fail-closed close-price lookup, and missing engineering-fixture identity label. No private data, cloud resource, deployment, or remote branch was modified.
+- The pre-reconciliation dirty worktree, including private reports/evidence and `canary_repo/`, remains preserved in local stash/untracked state and was not published.

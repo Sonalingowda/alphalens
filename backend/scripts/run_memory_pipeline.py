@@ -20,6 +20,7 @@ from app.opportunity_intelligence.persistence.memory import (
     DetectionMemoryRepository,
     EvidenceMemoryRepository,
     OpportunityMemoryRepository,
+    OpportunityPlanMemoryRepository,
     QualificationMemoryRepository,
     ScoringMemoryRepository,
     RankingMemoryRepository,
@@ -27,6 +28,7 @@ from app.opportunity_intelligence.persistence.memory import (
     OpportunityDetailMemoryRepository,
     ExplanationMemoryRepository,
     NotificationMemoryRepository,
+    LifecycleMemoryRepository,
 )
 from app.runtime_features.engine import RuntimeFeatureEngine
 from app.runtime_context.service import RuntimeMarketContextService
@@ -40,6 +42,8 @@ from app.runtime_ranking.service import RuntimeRankingService
 from app.runtime_notification.service import RuntimeNotificationService
 from app.runtime_dashboard.service import RuntimeDashboardProjectionService
 from app.runtime_detail.service import RuntimeOpportunityDetailProjectionService
+from app.runtime_lifecycle import RuntimeLifecycleService
+from app.runtime_indicators import RuntimeIndicatorService
 from app.opportunity_intelligence.domain import MarketScope
 
 # Use the test fixtures to create a baseline market snapshot and feature snapshot
@@ -60,6 +64,7 @@ async def main():
     detail_repo = OpportunityDetailMemoryRepository()
     explanations = ExplanationMemoryRepository()
     notifications = NotificationMemoryRepository()
+    lifecycles = LifecycleMemoryRepository()
 
     # Seed a market snapshot that matches BTCUSDT 5m
     base_market = _market_snapshot()
@@ -252,11 +257,18 @@ async def main():
     notification_service = RuntimeNotificationService(
         rankings=rankings,
         opportunities=opportunities,
+        lifecycles=lifecycles,
         notifications=notifications,
         code_version="test.notification",
     )
     dashboard_service = RuntimeDashboardProjectionService(
-        rankings=rankings, dashboard=dashboard_repo, code_version="test.dashboard"
+        rankings=rankings,
+        opportunities=opportunities,
+        lifecycles=lifecycles,
+        dashboard=dashboard_repo,
+        plans=OpportunityPlanMemoryRepository(),
+        scores=scores,
+        code_version="test.dashboard",
     )
     detail_service = RuntimeOpportunityDetailProjectionService(
         opportunities=opportunities,
@@ -286,7 +298,7 @@ async def main():
         async def build(self, market_snapshot, feature_snapshot):
             return context
 
-    from app.runtime_pipeline import _StubLifecycleService, _StubExplanationService
+    from app.runtime_pipeline import _StubExplanationService
 
     class ExplanationSaver:
         def __init__(self, inner, repo):
@@ -308,10 +320,10 @@ async def main():
         qualification=qualification_service,
         scoring=scoring_service,
         ranking=ranking_service,
-        lifecycle=_StubLifecycleService(),
+        lifecycle=RuntimeLifecycleService(lifecycles=lifecycles),
         notifications=notification_service,
         dashboard=dashboard_service,
-        indicators=type("Indicators", (), {"project": (lambda self, f: asyncio.sleep(0, result=()))})(),
+        indicators=RuntimeIndicatorService(),
         explanation=ExplanationSaver(_StubExplanationService(), explanations),
         detail=detail_service,
     )

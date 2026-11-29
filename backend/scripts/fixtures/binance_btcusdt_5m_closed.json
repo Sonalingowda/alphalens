@@ -1,4 +1,5 @@
 {
+  "fixture_identity": "engineering-only-section6-replacement-v1",
   "stream": "btcusdt@kline_5m",
   "data": {
     "e": "kline",
