@@ -251,3 +251,12 @@ This handover contains no credentials, secret values, private keys, environment 
 - Governance: **FAIL for promotion / BLOCKED for closure** — the required 365-day history, source coverage, 25,000 development labels, protected 8-week test, adequacy, independent review, and complete provenance evidence are not available.
 - CI: **PASS** — Backend, Frontend, and Containers workflows are green on published head `a2a4e9a6b99ca7da6bd2bfa8e38c044fdbba6daa`.
 - Detailed private evidence is retained at `artifact-training-assessment-20261129.md`; no production deployment, cloud expenditure, private-data publication, legacy-artifact mounting, or protected-storage deletion occurred.
+
+## Final model development mission checkpoint — 2026-11-29
+
+- Scientific scope decision: **BLOCKED before acquisition** — the frozen Candidate C acquisition policy is Kraken-only and explicitly prohibits substituting Binance or mixing venues without a new approved policy version. The requested Binance BTCUSDT/5m path therefore cannot be used for confirmatory training under the current governance.
+- Acceptance compatibility: **BLOCKED** — Candidate C’s frozen gates are class-label gates, while the current BTCUSDT/5m contract defines a continuous absolute-forward-log-move target. No approved end-to-end acceptance protocol exists for this contract; thresholds and definitions were not inferred or changed.
+- Model development: **NOT RUN** — no Binance archive was downloaded, no model was fitted or tuned, no protected data was accessed, and no artifact was packaged, mounted, promoted, or deployed.
+- Reusable implementation review: the 17-feature research walk-forward script, legacy BTC/USD/1d Ridge packager, and fail-closed five-feature contract were identified; none is a complete authorized compatible promotion path.
+- CI: **PASS** — Backend, Frontend, and Containers all passed on published head `d3b1030df9a193758bb33d2142e1aeb7505735a9`; the prior Frontend unhandled-error rerun passed without source changes.
+- New private evidence: `model-development-mission-20261129.md`. Further work requires explicit approval of a Binance BTCUSDT/5m quantitative policy and promotion criteria.
