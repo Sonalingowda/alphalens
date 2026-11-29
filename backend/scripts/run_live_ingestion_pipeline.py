@@ -50,6 +50,7 @@ from app.opportunity_intelligence.persistence.memory import (
     OpportunityDetailMemoryRepository,
     ExplanationMemoryRepository,
     NotificationMemoryRepository,
+    LifecycleMemoryRepository,
 )
 from app.runtime_features.engine import RuntimeFeatureEngine
 from app.runtime_context.service import RuntimeMarketContextService
@@ -63,7 +64,9 @@ from app.runtime_ranking.service import RuntimeRankingService
 from app.runtime_notification.service import RuntimeNotificationService
 from app.runtime_dashboard.service import RuntimeDashboardProjectionService
 from app.runtime_detail.service import RuntimeOpportunityDetailProjectionService
-from app.runtime_pipeline import _StubExplanationService, _StubLifecycleService
+from app.runtime_pipeline import _StubExplanationService
+from app.runtime_lifecycle import RuntimeLifecycleService
+from app.runtime_indicators import RuntimeIndicatorService
 from app.opportunity_intelligence.orchestration.pipeline import OpportunityIntelligencePipeline
 from app.opportunity_intelligence.orchestration.pipeline import PipelineRunRequest
 from app.opportunity_intelligence.repositories import EntityId
@@ -150,6 +153,7 @@ async def main():
     detail_repo = OpportunityDetailMemoryRepository()
     explanations = ExplanationMemoryRepository()
     notifications = NotificationMemoryRepository()
+    lifecycles = LifecycleMemoryRepository()
 
     class _PersistingExplanationService:
         def __init__(self, repository, delegate):
@@ -176,8 +180,8 @@ async def main():
     qualification_service = RuntimeQualificationService(opportunities=opportunities, evidence=evidence_repo, market_contexts=contexts, feature_snapshots=features, market_snapshots=markets, qualifications=qualifications, code_version=_CODE_VERSION)
     scoring_service = RuntimeScoringService(opportunities=opportunities, qualifications=qualifications, evidence=evidence_repo, market_contexts=contexts, scores=scores, code_version=_CODE_VERSION)
     ranking_service = RuntimeRankingService(scores=scores, qualifications=qualifications, opportunities=opportunities, rankings=rankings, code_version=_CODE_VERSION)
-    notification_service = RuntimeNotificationService(rankings=rankings, opportunities=opportunities, notifications=notifications, code_version=_CODE_VERSION)
-    dashboard_service = RuntimeDashboardProjectionService(rankings=rankings, dashboard=dashboard_repo, code_version=_CODE_VERSION)
+    notification_service = RuntimeNotificationService(rankings=rankings, opportunities=opportunities, lifecycles=lifecycles, notifications=notifications, code_version=_CODE_VERSION)
+    dashboard_service = RuntimeDashboardProjectionService(rankings=rankings, opportunities=opportunities, lifecycles=lifecycles, dashboard=dashboard_repo, plans=plans, scores=scores, code_version=_CODE_VERSION)
     detail_service = RuntimeOpportunityDetailProjectionService(opportunities=opportunities, market_snapshots=markets, market_contexts=contexts, evidence=evidence_repo, explanations=explanations, details=detail_repo, code_version=_CODE_VERSION)
 
     pipeline = OpportunityIntelligencePipeline(
@@ -190,10 +194,10 @@ async def main():
         qualification=qualification_service,
         scoring=scoring_service,
         ranking=ranking_service,
-        lifecycle=_StubLifecycleService(),
+        lifecycle=RuntimeLifecycleService(lifecycles=lifecycles),
         notifications=notification_service,
         dashboard=dashboard_service,
-        indicators=type("Indicators", (), {"project": (lambda self, f: asyncio.sleep(0, result=()))})(),
+        indicators=RuntimeIndicatorService(),
         explanation=_PersistingExplanationService(explanations, _StubExplanationService(explanations)),
         detail=detail_service,
     )
@@ -269,6 +273,36 @@ async def main():
         )
 
     await prefill_history(limit=1000)
+
+    # Run one complete pipeline cycle against the newest real, closed Binance
+    # candle.  This keeps the verification deterministic and avoids waiting
+    # for the next websocket close event during a short QA run.
+    if os.getenv("ALPHALENS_RUN_ON_PREFILL") == "1":
+        query = ScopedRepositoryQuery(
+            scope=runtime_scope,
+            as_of=datetime.now(timezone.utc),
+            limit=1,
+        )
+        latest = await markets.get_latest(query)
+        if latest is None:
+            raise RuntimeError("real Binance prefill produced no 5m snapshot")
+        result = await runtime_pipeline.run_for_snapshot(
+            latest,
+            latest.audit.available_at,
+        )
+        print(
+            "PREFILL_PIPELINE:",
+            "snapshot_id=", latest.snapshot_id,
+            "outcome=", getattr(result, "outcome", None),
+        )
+        for stage in getattr(result, "stages", ()):
+            print(
+                "PREFILL_STAGE:", stage.sequence, stage.stage.name,
+                "status=", stage.status.name,
+                "reason=", stage.reason_code,
+                "artifacts=", stage.artifact_ids,
+            )
+        return
 
     if backfill_only:
         return
