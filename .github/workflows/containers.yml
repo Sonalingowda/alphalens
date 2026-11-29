@@ -54,6 +54,9 @@ jobs:
           push: false
           load: true
           tags: alphalens-frontend:1.0.0
+          build-args: |
+            NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=${{ env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY }}
+            NEXT_PUBLIC_ALPHALENS_API_BASE_URL=http://127.0.0.1:8000
           cache-from: type=gha,scope=frontend
           cache-to: type=gha,mode=max,scope=frontend
       - name: Start infrastructure and application
