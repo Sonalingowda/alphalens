@@ -20,7 +20,7 @@ jobs:
       ALPHALENS_CLERK_SECRET_KEY: sk_test_ci_validation_only
       ALPHALENS_CLERK_AUTHORIZED_PARTIES: https://dashboard.example.com
       ALPHALENS_CLERK_AUTHORIZED_USER_ID: user_ci_validation_only
-      NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY: pk_test_ci_validation_only
+      NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY: pk_test_Y2xlcmsudGVzdCQ
       ALPHALENS_MARKET_DATA_STARTUP_ENABLED: "false"
       ALPHALENS_MIGRATION_DATABASE_URL: postgresql+asyncpg://alphalens_migrator:ci-migration-validation-only@postgres:5432/alphalens
     steps:
