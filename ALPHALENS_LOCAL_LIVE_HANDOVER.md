@@ -58,3 +58,9 @@ Gate 6 and Gate 7 remain blocked; this local handover does not authorize public 
 The owner-facing stack remains on `http://127.0.0.1:13003/` with API `http://127.0.0.1:18003/`. A separate thesis-integrated six-hour observation is supervised on PostgreSQL `127.0.0.1:55458`, PID `34264`, with evidence under `/private/tmp/alphalens-batch6z-live-20261026`. It is currently IN PROGRESS and must not be confused with the owner-facing worker or Batch 6U.
 
 The isolated worker accepts only finalized Binance BTCUSDT/5m candles, keeps trading and external notifications disabled, and reports model availability separately. Do not claim a six-hour PASS until the scheduled observation completes and its final report is reviewed.
+
+## End-of-day save — 2026-11-30
+
+Active development is stopped for today. The fixed tracker has Checkpoints 04 and 05 complete and ten remaining checkpoints: 01, 02, 03, 06, 07, 08, 09, 10, 11, and 12. Predictive model promotion remains blocked; the local owner stack and truthful no-candidate/model-unavailable behavior remain unchanged.
+
+Tomorrow starts at: **PRODUCT COMPLETION AND RESEARCH FREEZE**. Resume model-independent product capabilities, opportunity intelligence, authentication, and live reliability first. Resume AWS migration only after Support case `179605561800562` confirms eligibility. External storage remains deferred.

@@ -360,3 +360,33 @@ This handover contains no credentials, secret values, private keys, environment 
 - Best nonlinear correlation gain versus ATR was only **+0.0107** (combined thematic features), below the frozen **+0.05** requirement. ATR outperformed every nonlinear set at the 90th and 95th target tails. Development ESS remained **302.49** versus the frozen **2,000** requirement.
 - Existing linear controls remained stronger on the complete acceptance vector; no nonlinear candidate passed all gates. The amendment's stopping criteria were met and this branch is **STOPPED**. No further HPO cycle is justified without a new approved scientific question.
 - Checkpoint 06 remains **EXPLORATORY COMPLETE / CONFIRMATORY BLOCKED**. No protected holdout, production-contract change, artifact promotion, AWS write, deployment, or deletion occurred. Evidence is private `nonlinear-experiment-report-20261130.md` and `nonlinear-experiment-results.json`.
+
+## End-of-day save and handover — 2026-11-30
+
+### Fixed 12-checkpoint tracker
+
+- **Completed:** Checkpoint 04 — CI and dependency security controls; Checkpoint 05 — scientific research governance.
+- **Remaining:** 10 checkpoints — 01, 02, 03, 06, 07, 08, 09, 10, 11, and 12. No checkpoint IDs were added, removed, or renumbered.
+- **Checkpoint 06:** exploratory research complete, linear and bounded nonlinear branches stopped without a qualifying artifact; confirmatory validation and model promotion remain blocked.
+
+### Engineering and research closure
+
+- Integrated application source is published on `integration/source-reconciliation-20261129` at commit `a4b195440bbed46e1428de7aa94ea3eeb4f8ac7e`.
+- Completed engineering evidence includes PostgreSQL persistence/restart verification, browser/dashboard checks, Clerk local-owner isolation, dependency risk acceptance, container hardening, and CI workflow history.
+- Completed research evidence includes the frozen Binance BTCUSDT/5m policy, 365-day and expanded 730-day development studies, exact ESS correction, Ridge/Elastic Net/Huber comparisons, feature redundancy analysis, bounded HistGradientBoosting experiments, unsuccessful candidates, tail/regime/calibration results, reproducibility runs, manifests, and checksums.
+- No candidate passed all frozen scientific requirements. No production artifact was packaged, promoted, mounted, or activated. The five-feature production contract remains unchanged.
+
+### Final available CI and operational state
+
+- For `a4b1954`: Backend **PASS**, Frontend **PASS**, Containers **IN PROGRESS** at the last status read. The prior published commit `b6b36b7` had all three workflows **PASS**.
+- AWS Support case `179605561800562`: **SUBMITTED / PENDING** for Free-plan and promotional-credit eligibility. No duplicate case or eligibility recheck was made.
+- Last verified AWS balance: **$120 available credits**; recorded AWS expenditure: **$0**.
+- Mac storage reclaimed: **3.324493 GiB**. No original database, disk, recovery source, private evidence, or unrelated project was deleted.
+- External storage remains deferred. Critical recovery copies, research datasets, experiment configurations, reports, and checksum manifests remain on the Mac under `/Users/sonalingowda/alphalens-recovery-20261125/`.
+- Uncommitted/untracked work is preserved. The unrelated untracked `canary_repo/` was not inspected, staged, modified, or deleted.
+
+### Tomorrow starting checkpoint
+
+Start with: **PRODUCT COMPLETION AND RESEARCH FREEZE**.
+
+Priorities: complete model-independent product capabilities; advance opportunity intelligence, authentication, and live reliability; resume AWS migration only after eligibility confirmation; keep external storage deferred; keep predictive-model promotion blocked. Do not repeat completed audits or nonlinear experiments. No AWS writes, paid services, deployment, deletion, or unrelated-project changes are authorized by this handover.
