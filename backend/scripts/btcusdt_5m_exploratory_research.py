@@ -200,6 +200,22 @@ def verify_against_production(rows: list[Candle], values: dict[str, np.ndarray])
     return {"sample_rows": len(sample), "max_absolute_error": max_error, "full_production_pipeline_checked": True, "within_float64_tolerance": all(error < tolerance for error in max_error.values()), "tolerance": tolerance}
 
 
+def effective_sample_size(values: np.ndarray) -> dict[str, object]:
+    """Use the frozen first-non-positive integrated-autocorrelation rule."""
+    centered = values - np.mean(values)
+    size = 1 << (2 * len(centered) - 1).bit_length()
+    spectrum = np.fft.rfft(centered, size)
+    autocorrelation = np.fft.irfft(spectrum * np.conjugate(spectrum), size)[: len(centered)]
+    autocorrelation /= autocorrelation[0]
+    positive = []
+    for correlation in autocorrelation[1:]:
+        if not np.isfinite(correlation) or correlation <= 0:
+            break
+        positive.append(float(correlation))
+    integrated_time = 1.0 + 2.0 * sum(positive)
+    return {"count": int(len(values)), "first_nonpositive_lag": int(len(positive) + 1), "positive_autocorrelations_used": int(len(positive)), "integrated_autocorrelation_time": float(integrated_time), "effective_sample_size": float(len(values) / integrated_time)}
+
+
 def walk_forward(rows: list[Candle], feature_values: dict[str, np.ndarray]) -> tuple[dict[str, object], list[dict[str, object]]]:
     timestamps = np.array([row.timestamp for row in rows])
     closes = np.array([row.close for row in rows], dtype=np.float64)
@@ -249,13 +265,7 @@ def walk_forward(rows: list[Candle], feature_values: dict[str, np.ndarray]) -> t
     decile_edges = np.quantile(development_targets, np.arange(0.1, 1.0, 0.1))
     decile_counts = np.bincount(np.digitize(development_targets, decile_edges, right=True), minlength=10).tolist()
     block_targets = development_targets[: (len(development_targets) // 12) * 12].reshape(-1, 12).mean(axis=1)
-    autocorrelations: list[float] = []
-    for lag in range(1, min(100, len(block_targets) - 1)):
-        correlation = float(np.corrcoef(block_targets[:-lag], block_targets[lag:])[0, 1])
-        if not np.isfinite(correlation) or correlation <= 0:
-            break
-        autocorrelations.append(correlation)
-    effective_sample_size = float(len(block_targets) / (1 + 2 * sum(autocorrelations)))
+    block_ess = effective_sample_size(block_targets)
     regime_results: dict[str, object] = {}
     for regime_start in range(0, 365, 30):
         mask = np.array([(timestamp - DEV_START).days // 30 == regime_start // 30 for timestamp in test_timestamps])
@@ -265,7 +275,7 @@ def walk_forward(rows: list[Candle], feature_values: dict[str, np.ndarray]) -> t
     ridge_metrics = metrics(actual, ridge)
     atr_metrics = metrics(actual, atr)
     rolling_metrics = metrics(actual, rolling)
-    summary = {"development_labels": int(np.count_nonzero(valid)), "expected_development_labels": int((DEV_END_EXCLUSIVE - DEV_START).total_seconds() / 300 - HORIZON), "label_adequacy_fraction": float(np.count_nonzero(valid) / ((DEV_END_EXCLUSIVE - DEV_START).total_seconds() / 300)), "development_target_decile_counts": decile_counts, "development_non_overlapping_60m_blocks": int(len(block_targets)), "development_effective_sample_size": effective_sample_size, "folds": len(folds), "ridge": ridge_metrics, "atr_x1_5": atr_metrics, "rolling_mean_50": rolling_metrics, "ridge_mae_reduction_vs_atr": float(1 - ridge_metrics["mae"] / atr_metrics["mae"]), "ridge_mae_reduction_vs_rolling": float(1 - ridge_metrics["mae"] / rolling_metrics["mae"]), "ridge_r2_improvement_vs_atr": float(ridge_metrics["r2"] - atr_metrics["r2"]), "ridge_r2_improvement_vs_rolling": float(ridge_metrics["r2"] - rolling_metrics["r2"]), "regimes": regime_results}
+    summary = {"development_labels": int(np.count_nonzero(valid)), "expected_development_labels": int((DEV_END_EXCLUSIVE - DEV_START).total_seconds() / 300 - HORIZON), "label_adequacy_fraction": float(np.count_nonzero(valid) / ((DEV_END_EXCLUSIVE - DEV_START).total_seconds() / 300)), "development_target_decile_counts": decile_counts, "development_non_overlapping_60m_blocks": int(len(block_targets)), "development_ess": block_ess, "folds": len(folds), "ridge": ridge_metrics, "atr_x1_5": atr_metrics, "rolling_mean_50": rolling_metrics, "ridge_mae_reduction_vs_atr": float(1 - ridge_metrics["mae"] / atr_metrics["mae"]), "ridge_mae_reduction_vs_rolling": float(1 - ridge_metrics["mae"] / rolling_metrics["mae"]), "ridge_r2_improvement_vs_atr": float(ridge_metrics["r2"] - atr_metrics["r2"]), "ridge_r2_improvement_vs_rolling": float(ridge_metrics["r2"] - rolling_metrics["r2"]), "regimes": regime_results}
     return summary, folds
 
 
