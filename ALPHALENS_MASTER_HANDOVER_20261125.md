@@ -308,3 +308,11 @@ This handover contains no credentials, secret values, private keys, environment 
 - Container CI: **PENDING** — Backend and Frontend passed on `f04f45b`; Containers was still running at the last check.
 - Development dependency closure: **RISK ACCEPTANCE PREPARED / NOT CLOSED** — the non-force `npm audit fix --dry-run --package-lock-only` reproduced npm's `edgesOut` failure without lockfile changes. Nineteen development/transitive advisories remain; production dependency checks remain green. Private risk acceptance records the bounded development-only exposure and owner-acceptance requirement.
 - AWS Support path: **PREPARED** — Free-plan account/billing inquiries can be submitted without Premium Support through Support Center → Create case → Account and billing. The prepared inquiry discloses account `828573071280` and prior account `960328030812`; no case was submitted by the CLI.
+
+## AWS Support and final CI checkpoint — 2026-11-30
+
+- AWS Support case: **SUBMITTED / PENDING** — case `179605561800562` was submitted by the owner for Free-plan and promotional-credit eligibility. No duplicate case, eligibility recheck, AWS write, paid upgrade, or advanced-feature activation was performed.
+- CI: **PASS** — Backend, Frontend, and Containers all passed on published commit `bcaacc3fad5afaeb582fd13b1ae905b407e6a4df`. The Frontend teardown fix is confirmed in CI.
+- Scientific protocol: **FINAL OWNER-APPROVAL DRAFT** — the private Binance BTCUSDT/5m protocol freezes provider scope, completed-candle chronology, continuous target, five-feature contract, fold-local preprocessing, walk-forward/baseline evaluation, economic/regime/calibration checks, protected holdout custody, reproducibility, independent review, and separate promotion approval. No research data or model was run.
+- Development security: **RISK ACCEPTANCE OPEN** — 19 development/transitive advisories remain after non-force remediation reproduced npm `edgesOut`; no forced upgrade or suppression was used. Production dependency checks remain green.
+- Fixed tracker IDs are preserved; no new checkpoint was created. AWS writes, model training, promotion, deployment, and data deletion remain blocked pending their existing approvals.
