@@ -260,3 +260,45 @@ This handover contains no credentials, secret values, private keys, environment 
 - Reusable implementation review: the 17-feature research walk-forward script, legacy BTC/USD/1d Ridge packager, and fail-closed five-feature contract were identified; none is a complete authorized compatible promotion path.
 - CI: **PASS** — Backend, Frontend, and Containers all passed on published head `d3b1030df9a193758bb33d2142e1aeb7505735a9`; the prior Frontend unhandled-error rerun passed without source changes.
 - New private evidence: `model-development-mission-20261129.md`. Further work requires explicit approval of a Binance BTCUSDT/5m quantitative policy and promotion criteria.
+
+## AWS security and migration preparation checkpoint — 2026-11-30
+
+- AWS identity: **PASS** — profile `alphalens-new` authenticated to account `828573071280` in `us-east-1` with temporary STS credentials; no root or permanent credentials used.
+- Least privilege: **BLOCKED** — the assumed `AccountFullAccessRole` has AWS-managed `AdministratorAccess`; a read-only Agent Toolkit proxy mode is available, but no IAM role or policy was modified. Organization SCPs explicitly deny RDS, ElastiCache, ECR, Lambda, SageMaker, CloudFormation, and account-alias reads; SCP documents were not readable by this profile.
+- Migration preparation: **PASS / NOT EXECUTED** — reused the existing 21-dump manifest and checksums. Selected dumps, research, and execution evidence total 124,211,258 bytes / 118.457086 MiB; 20% working capacity is 149,053,510 bytes / 142.148503 MiB. No bucket, object, key, resource, or upload was created.
+- Policy preparation: **PASS / DRAFT ONLY** — private un-applied S3 backup, EC2 inspection, and SageMaker observation policies are retained with the migration plan. The backup draft excludes delete permission and requires TLS/SSE-S3 under a dedicated prefix.
+- Cost plan: **PASS / ZERO SPEND** — no AWS compute or managed database/cache was created. S3 storage at the prepared size is negligible and remains an estimate only; no charge or credit consumption occurred.
+- Mac reclamation: **BLOCKED / NOT RUN** — independent backup and unique-data verification remain prerequisites. Original disks, databases, evidence, and unrelated repositories were preserved.
+- Credit-earning/use plan: **PREPARED / NOT EXECUTED** — credits are a spending balance, not an earned-resource mechanism. No compute, managed database, cache, or upload activity was started; any future S3 or bounded compute use requires explicit authorization, cost guardrails, and cleanup evidence.
+
+## Secure backup execution readiness checkpoint — 2026-11-30
+
+- Policy validation: **PASS** — the three individual S3/EC2/SageMaker IAM drafts returned no IAM Access Analyzer findings. The drafts remain un-applied.
+- Unique-data reconciliation: **PASS** — 29 non-empty files in `/Users/sonalingowda/alphalens-backups` are not hash-equivalent to the selected recovery/research/evidence set; two zero-byte duplicates were excluded. Complete proposed backup source is 204,591,267 bytes / 195.113437 MiB; recommended 20% working capacity is 234.136124 MiB.
+- Execution readiness: **READY FOR AUTHORIZATION / NOT EXECUTED** — one consolidated procedure specifies a private S3 bucket, public-access blocking, BucketOwnerEnforced ownership, versioning, SSE-S3, TLS-only access, client-side encryption, restricted prefix permissions, checksum upload/download, isolated restore, and no automatic deletion.
+- Required owner inputs: exact bucket or approved existing bucket ARN, restricted-role trust principal ARN, client-side encryption recipient public key, independent-destination confirmation, and capacity approval. The `age` binary is not installed locally.
+- Storage reclamation: **BLOCKED / NOT RUN** — independent backup and isolated restoration must pass first. Original disks, databases, recovery data, evidence, and unrelated projects remain preserved.
+- Detailed private procedure: `aws-secure-backup-execution-authorization-20261130.md`; no AWS write, upload, IAM change, paid upgrade, advanced feature, or production change occurred.
+
+## Backup execution gate checkpoint — 2026-11-30
+
+- Execution result: **STOPPED BEFORE WRITE** — STS identity remained account `828573071280` with temporary credentials and Cost Explorer reported estimated November spend of `$0.00`.
+- Security/billing blockers: Free-plan credit eligibility was not independently verifiable through the installed CLI; no external volume or independent encryption-key recovery destination was available; `age` was not installed and no key was generated.
+- Non-actions: no bucket, IAM role, policy, key, archive, upload, restore, lifecycle rule, or local deletion occurred. Original data and unrelated projects remain preserved.
+- Private evidence: `aws-backup-execution-gate-20261130.md`; execution remains ready only after the two genuine authorization inputs are resolved.
+
+## Backup blocker resolution checkpoint — 2026-11-30
+
+- External storage: **BLOCKED** — no external disk is mounted and `/Volumes` contains only the system volume; independent backup creation was not attempted.
+- Local encryption tooling: **PASS** — `age` v1.3.2 installed through Homebrew; no key was generated because independent key recovery is not yet available.
+- AWS Support: **PREPARED / NOT SENT** — private inquiry draft requests confirmation of Free plan status, `$120` promotional-credit eligibility, backup service coverage, and disclosure of prior account `960328030812` versus target account `828573071280`.
+- Non-actions: no AWS write, bucket, IAM role, encryption key, archive, upload, download, restoration, or deletion occurred.
+- Private evidence: `aws-support-free-plan-credit-inquiry-20261130.md`; originals and unrelated projects remain preserved.
+
+## AWS-first execution continuation checkpoint — 2026-11-30
+
+- AWS eligibility/support: **BLOCKED** — target identity remains verified, but the AWS Support API requires Premium Support; no eligibility confirmation or AWS write was attempted.
+- Safe Mac reclamation: **PASS** — npm cache garbage collection/cleanup and age-specific Homebrew cleanup reclaimed 3.324493 GiB. Colima, Lima, Docker Desktop data, recovery databases, research, evidence, backups, repositories, and unrelated projects were preserved.
+- Frontend CI defect: **FIXED LOCALLY** — added global Testing Library cleanup to prevent React work after jsdom teardown. Local frontend tests (41), typecheck, and lint pass. The fix is pending publication/CI verification.
+- Development advisories: **OPEN** — the existing 19 development/transitive npm advisories remain; no forced upgrade or suppression was applied. Production dependency checks remain previously green.
+- Scientific protocol: **PREPARED / OWNER APPROVAL REQUIRED** — private Binance BTCUSDT/5m protocol draft records provider, continuous target, five-feature contract, chronology, walk-forward, protected holdout, economics, reproducibility, and independent-review gates. No acquisition or fitting occurred.
