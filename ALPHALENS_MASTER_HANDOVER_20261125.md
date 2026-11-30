@@ -353,3 +353,10 @@ This handover contains no credentials, secret values, private keys, environment 
 - **Redundancy confirmed:** nine pairs exceeded absolute correlation 0.90, including Bollinger/rolling standard deviation `0.96136`, ATR/Garman–Klass `0.92252`, EMA-gap/MACD fraction `0.95175`, and 60-candle return/trend `1.0`. The five-feature production contract remains unchanged.
 - **Amendment prepared:** private `nonlinear-research-amendment-v1.1.0-20261130.md` predeclares thematic feature sets, HistGradientBoosting candidates, nested chronological validation, stopping criteria, and unchanged thresholds. Nonlinear fitting requires independent review/approval of this amendment and was not run.
 - Checkpoint 06 remains **EXPLORATORY COMPLETE / CONFIRMATORY BLOCKED**. No protected data, AWS writes, promotion, deployment, or deletion occurred.
+
+## Checkpoint 06 bounded nonlinear experiment — 2026-11-30
+
+- Independent amendment review passed; the finite run executed six feature sets, sixteen HistGradientBoosting configurations, and two chronological outer folds. Repeated output was scientifically identical; runtime was 196.52s and 196.10s with no warnings.
+- Best nonlinear correlation gain versus ATR was only **+0.0107** (combined thematic features), below the frozen **+0.05** requirement. ATR outperformed every nonlinear set at the 90th and 95th target tails. Development ESS remained **302.49** versus the frozen **2,000** requirement.
+- Existing linear controls remained stronger on the complete acceptance vector; no nonlinear candidate passed all gates. The amendment's stopping criteria were met and this branch is **STOPPED**. No further HPO cycle is justified without a new approved scientific question.
+- Checkpoint 06 remains **EXPLORATORY COMPLETE / CONFIRMATORY BLOCKED**. No protected holdout, production-contract change, artifact promotion, AWS write, deployment, or deletion occurred. Evidence is private `nonlinear-experiment-report-20261130.md` and `nonlinear-experiment-results.json`.
