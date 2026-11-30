@@ -63,7 +63,9 @@ def load_archives(directory: Path) -> tuple[list[Candle], list[dict[str, object]
                 for fields in csv.reader(line.decode("utf-8") for line in raw):
                     if len(fields) != 12:
                         raise ValueError(f"unexpected kline width in {archive}")
-                    timestamp = datetime.fromtimestamp(int(fields[0]) / 1_000_000, tz=timezone.utc)
+                    raw_timestamp = int(fields[0])
+                    timestamp_seconds = raw_timestamp / (1_000_000 if raw_timestamp >= 100_000_000_000_000 else 1_000)
+                    timestamp = datetime.fromtimestamp(timestamp_seconds, tz=timezone.utc)
                     rows.append(Candle(timestamp, *(float(fields[i]) for i in (1, 2, 3, 4, 5))))
                     count += 1
         files.append({"file": archive.name, "sha256": digest, "rows": count, "bytes": archive.stat().st_size})

@@ -338,3 +338,11 @@ This handover contains no credentials, secret values, private keys, environment 
 - Diagnostics: monotonic pooled calibration; residual median absolute error `0.000922`, 90th `0.002692`, 95th `0.003818`, 99th `0.007938`; VIFs show high collinearity for Bollinger width `13.73` and rolling standard deviation `18.06`; ADX contribution is minimal. Full detail is in private `research-diagnostics.json` and the updated exploratory report.
 - Additional 2024-10 through 2025-09 history is estimated at **5,539,262 compressed bytes** and is storage-feasible, but more history cannot fix the current fold ESS. A compliant fold-duration change and any alternative-model/alpha selection protocol require owner approval before execution.
 - Checkpoint 06 remains **EXPLORATORY COMPLETE / CONFIRMATORY BLOCKED**. No protected holdout, alternative model, AWS write, artifact promotion, deployment, or deletion occurred.
+
+## Checkpoint 06 expanded research — 2026-11-30
+
+- **Expanded development executed under approval.** Added official October 2024–September 2025 archives; protected boundary stayed 2026-10-05 UTC and zero protected rows were read.
+- **Nested validation:** two 180-day outer folds with 365-day minimum training, 90-day inner selection, fold-local preprocessing, and 250-candle purge. Outer fold ESS values were 109.67 and 169.55, above the frozen 100 minimum. Development ESS improved to 302.49 but remains below the frozen 2,000 minimum.
+- **Candidates:** Ridge, Elastic Net, and Huber were run using the predeclared grids. Pooled MAE/R²/correlation: Ridge `0.0013481/0.1857/0.4314`; Elastic Net `0.0013337/0.1840/0.4293`; Huber `0.0012826/0.1569/0.4310`; ATR baseline `0.0015106/0.0541/0.4173`. Correlation improvements versus ATR were only `+0.0141`, `+0.0120`, and `+0.0137`; all fail the frozen `+0.05` gate.
+- **Tail failure:** ATR outperformed all candidates at the 90th and 95th target tails. Candidate selections varied between folds, showing instability.
+- **Disposition:** **Checkpoint 06 remains EXPLORATORY COMPLETE / CONFIRMATORY BLOCKED.** No candidate qualifies for artifact preparation or promotion. Evidence is private `expanded-research-report-20261130.md` and `expanded-research-results.json`; no AWS write, deployment, holdout access, or deletion occurred.
