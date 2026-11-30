@@ -302,3 +302,9 @@ This handover contains no credentials, secret values, private keys, environment 
 - Frontend CI defect: **FIXED LOCALLY** — added global Testing Library cleanup to prevent React work after jsdom teardown. Local frontend tests (41), typecheck, and lint pass. The fix is pending publication/CI verification.
 - Development advisories: **OPEN** — the existing 19 development/transitive npm advisories remain; no forced upgrade or suppression was applied. Production dependency checks remain previously green.
 - Scientific protocol: **PREPARED / OWNER APPROVAL REQUIRED** — private Binance BTCUSDT/5m protocol draft records provider, continuous target, five-feature contract, chronology, walk-forward, protected holdout, economics, reproducibility, and independent-review gates. No acquisition or fitting occurred.
+
+## Fixed tracker continuation checkpoint — 2026-11-30
+
+- Container CI: **PENDING** — Backend and Frontend passed on `f04f45b`; Containers was still running at the last check.
+- Development dependency closure: **RISK ACCEPTANCE PREPARED / NOT CLOSED** — the non-force `npm audit fix --dry-run --package-lock-only` reproduced npm's `edgesOut` failure without lockfile changes. Nineteen development/transitive advisories remain; production dependency checks remain green. Private risk acceptance records the bounded development-only exposure and owner-acceptance requirement.
+- AWS Support path: **PREPARED** — Free-plan account/billing inquiries can be submitted without Premium Support through Support Center → Create case → Account and billing. The prepared inquiry discloses account `828573071280` and prior account `960328030812`; no case was submitted by the CLI.
