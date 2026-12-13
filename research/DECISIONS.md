@@ -122,3 +122,15 @@
 - Further unbounded algorithm or threshold additions would be algorithm
   shopping rather than valid confirmation of a model; the current evidence is
   recorded as FAIL.
+
+## 2026-12-14 — V10 coverage diagnostic
+
+- Tested the original-guide selection behavior without the extra requirement
+  that the selection block be profitable, while leaving every outer approval
+  gate unchanged.
+- V10 produced 228 pooled trades, proving that low trade count was not the
+  underlying blocker. It returned -0.316R expectancy, 0.650 profit factor,
+  -113.832R after-tax total, and 81.3R drawdown.
+- The development evidence therefore indicates a missing underlying edge, not
+  a software, calibration, or fold-coverage problem. No model was approved;
+  November remains sealed and runtime remains fail-closed.

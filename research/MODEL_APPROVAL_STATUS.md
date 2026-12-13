@@ -50,9 +50,10 @@ engine and does not create signals while this gate is closed.
 
 ## Next eligible action
 
-The owner-authorized V5–V9 continuation cycles were executed. None produced an
-eligible candidate. The strongest path produced only 21 trades and failed the
-minimum-evidence, bootstrap, equal-count random, and calibration gates; the
-other fixed families were negative or produced no eligible candidate. Keep the
-model unavailable, keep November sealed, and do not deploy or paper-present
-signals as if they were approved.
+The owner-authorized V5–V10 continuation cycles were executed. None produced
+an eligible candidate. V10 deliberately removed only the extra fold-abstention
+rule and produced 228 trades, but failed the economic, bootstrap, drawdown,
+random-baseline, and calibration gates. This confirms that the current blocker
+is missing trading edge, not insufficient trade count. Keep the model
+unavailable, keep November sealed, and do not deploy or paper-present signals
+as if they were approved.
