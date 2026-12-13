@@ -50,7 +50,9 @@ engine and does not create signals while this gate is closed.
 
 ## Next eligible action
 
-Freeze and document a new research protocol before any additional candidate is
-tested. Until that protocol produces enough independent evidence to satisfy
-all gates, keep the model unavailable, keep November sealed, and do not
-deploy or paper-present signals as if they were approved.
+The newly authorized V5 protocol was frozen and executed. It did not produce
+an eligible candidate: the strongest family produced 21 trades and failed the
+minimum-evidence, bootstrap, equal-count random, and calibration gates.
+Until a future explicitly authorized protocol produces enough independent
+evidence to satisfy all gates, keep the model unavailable, keep November
+sealed, and do not deploy or paper-present signals as if they were approved.

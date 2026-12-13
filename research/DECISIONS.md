@@ -86,3 +86,20 @@
 - It does not claim permanent model training or trading expertise, and it does
   not change any acceptance gate, reopen November, approve a model, or enable
   exchange execution.
+
+## 2026-12-13 — V5 authorized research cycle
+
+- Preserved V2, V3, V4, and the separate short-track results; no prior report
+  was rewritten.
+- Froze `SPOT_LONG_PROTOCOL_V5.md` before execution. V5 evaluated 144 fixed
+  candidates using the causal feature set, target-before-stop labels, realistic
+  costs, five-minute delay, tax, walk-forward selection, bootstrap uncertainty,
+  an equal-count random baseline, and calibration.
+- Used only January 2021 through October 2026 development data. November 2026
+  remained sealed and was not read, downloaded, summarized, or used.
+- The strongest gradient-boosting candidate had 21 trades and positive raw
+  expectancy, but failed the 200-trade minimum, bootstrap lower-bound,
+  equal-count random, and calibration gates. Logistic regression also failed
+  the economic and evidence gates.
+- No candidate was approved. No artifact was packaged, registered, activated,
+  deployed, or connected to exchange execution. Runtime remains fail-closed.
