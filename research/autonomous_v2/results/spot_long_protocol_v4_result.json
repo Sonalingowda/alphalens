@@ -1,0 +1,685 @@
+{
+  "candidate_passed": false,
+  "candidates": {
+    "logistic_h12_threshold_0.50": {
+      "horizon_bars": 12,
+      "metrics": {
+        "after_tax_total_r": 0,
+        "bootstrap_lower_bound_r": null,
+        "delay_5m": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": null,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": null,
+          "trades": 0
+        },
+        "doubled_slippage": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": null,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": null,
+          "trades": 0
+        },
+        "gap_flagged_trades": 0,
+        "max_drawdown_r": 0.0,
+        "net_expectancy_r": null,
+        "net_total_r": 0,
+        "outcomes": {
+          "AMBIGUOUS_STOP_FIRST": 0,
+          "GAP_STOP": 0,
+          "STOP_HIT": 0,
+          "TARGET_HIT": 0,
+          "TIMEOUT": 0
+        },
+        "passes": {
+          "after_tax_positive": false,
+          "bootstrap_lower_bound_above_zero": false,
+          "delay_5m_positive": false,
+          "doubled_slippage_positive": false,
+          "drawdown_at_most_20R": true,
+          "net_expectancy_at_least_0_10R": false,
+          "positive_expectancy_in_two_thirds_years": false,
+          "profit_factor_at_least_1_50": true,
+          "trades_at_least_200": false
+        },
+        "positive_trades": 0,
+        "positive_year_fraction": 0.0,
+        "profit_factor": null,
+        "trades": 0,
+        "year_expectancy_r": {}
+      },
+      "passed": false,
+      "test_rows": 35412,
+      "threshold": 0.5,
+      "trades": [],
+      "train_log_loss": 0.6851324033955565,
+      "train_rows": 575023
+    },
+    "logistic_h12_threshold_0.55": {
+      "horizon_bars": 12,
+      "metrics": {
+        "after_tax_total_r": 0,
+        "bootstrap_lower_bound_r": null,
+        "delay_5m": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": null,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": null,
+          "trades": 0
+        },
+        "doubled_slippage": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": null,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": null,
+          "trades": 0
+        },
+        "gap_flagged_trades": 0,
+        "max_drawdown_r": 0.0,
+        "net_expectancy_r": null,
+        "net_total_r": 0,
+        "outcomes": {
+          "AMBIGUOUS_STOP_FIRST": 0,
+          "GAP_STOP": 0,
+          "STOP_HIT": 0,
+          "TARGET_HIT": 0,
+          "TIMEOUT": 0
+        },
+        "passes": {
+          "after_tax_positive": false,
+          "bootstrap_lower_bound_above_zero": false,
+          "delay_5m_positive": false,
+          "doubled_slippage_positive": false,
+          "drawdown_at_most_20R": true,
+          "net_expectancy_at_least_0_10R": false,
+          "positive_expectancy_in_two_thirds_years": false,
+          "profit_factor_at_least_1_50": true,
+          "trades_at_least_200": false
+        },
+        "positive_trades": 0,
+        "positive_year_fraction": 0.0,
+        "profit_factor": null,
+        "trades": 0,
+        "year_expectancy_r": {}
+      },
+      "passed": false,
+      "test_rows": 35412,
+      "threshold": 0.55,
+      "trades": [],
+      "train_log_loss": 0.6851324033955565,
+      "train_rows": 575023
+    },
+    "logistic_h12_threshold_0.60": {
+      "horizon_bars": 12,
+      "metrics": {
+        "after_tax_total_r": 0,
+        "bootstrap_lower_bound_r": null,
+        "delay_5m": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": null,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": null,
+          "trades": 0
+        },
+        "doubled_slippage": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": null,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": null,
+          "trades": 0
+        },
+        "gap_flagged_trades": 0,
+        "max_drawdown_r": 0.0,
+        "net_expectancy_r": null,
+        "net_total_r": 0,
+        "outcomes": {
+          "AMBIGUOUS_STOP_FIRST": 0,
+          "GAP_STOP": 0,
+          "STOP_HIT": 0,
+          "TARGET_HIT": 0,
+          "TIMEOUT": 0
+        },
+        "passes": {
+          "after_tax_positive": false,
+          "bootstrap_lower_bound_above_zero": false,
+          "delay_5m_positive": false,
+          "doubled_slippage_positive": false,
+          "drawdown_at_most_20R": true,
+          "net_expectancy_at_least_0_10R": false,
+          "positive_expectancy_in_two_thirds_years": false,
+          "profit_factor_at_least_1_50": true,
+          "trades_at_least_200": false
+        },
+        "positive_trades": 0,
+        "positive_year_fraction": 0.0,
+        "profit_factor": null,
+        "trades": 0,
+        "year_expectancy_r": {}
+      },
+      "passed": false,
+      "test_rows": 35412,
+      "threshold": 0.6,
+      "trades": [],
+      "train_log_loss": 0.6851324033955565,
+      "train_rows": 575023
+    },
+    "logistic_h288_threshold_0.50": {
+      "horizon_bars": 288,
+      "metrics": {
+        "after_tax_total_r": 0,
+        "bootstrap_lower_bound_r": null,
+        "delay_5m": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": null,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": null,
+          "trades": 0
+        },
+        "doubled_slippage": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": null,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": null,
+          "trades": 0
+        },
+        "gap_flagged_trades": 0,
+        "max_drawdown_r": 0.0,
+        "net_expectancy_r": null,
+        "net_total_r": 0,
+        "outcomes": {
+          "AMBIGUOUS_STOP_FIRST": 0,
+          "GAP_STOP": 0,
+          "STOP_HIT": 0,
+          "TARGET_HIT": 0,
+          "TIMEOUT": 0
+        },
+        "passes": {
+          "after_tax_positive": false,
+          "bootstrap_lower_bound_above_zero": false,
+          "delay_5m_positive": false,
+          "doubled_slippage_positive": false,
+          "drawdown_at_most_20R": true,
+          "net_expectancy_at_least_0_10R": false,
+          "positive_expectancy_in_two_thirds_years": false,
+          "profit_factor_at_least_1_50": true,
+          "trades_at_least_200": false
+        },
+        "positive_trades": 0,
+        "positive_year_fraction": 0.0,
+        "profit_factor": null,
+        "trades": 0,
+        "year_expectancy_r": {}
+      },
+      "passed": false,
+      "test_rows": 35136,
+      "threshold": 0.5,
+      "trades": [],
+      "train_log_loss": 0.6910251175220055,
+      "train_rows": 573091
+    },
+    "logistic_h288_threshold_0.55": {
+      "horizon_bars": 288,
+      "metrics": {
+        "after_tax_total_r": 0,
+        "bootstrap_lower_bound_r": null,
+        "delay_5m": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": null,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": null,
+          "trades": 0
+        },
+        "doubled_slippage": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": null,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": null,
+          "trades": 0
+        },
+        "gap_flagged_trades": 0,
+        "max_drawdown_r": 0.0,
+        "net_expectancy_r": null,
+        "net_total_r": 0,
+        "outcomes": {
+          "AMBIGUOUS_STOP_FIRST": 0,
+          "GAP_STOP": 0,
+          "STOP_HIT": 0,
+          "TARGET_HIT": 0,
+          "TIMEOUT": 0
+        },
+        "passes": {
+          "after_tax_positive": false,
+          "bootstrap_lower_bound_above_zero": false,
+          "delay_5m_positive": false,
+          "doubled_slippage_positive": false,
+          "drawdown_at_most_20R": true,
+          "net_expectancy_at_least_0_10R": false,
+          "positive_expectancy_in_two_thirds_years": false,
+          "profit_factor_at_least_1_50": true,
+          "trades_at_least_200": false
+        },
+        "positive_trades": 0,
+        "positive_year_fraction": 0.0,
+        "profit_factor": null,
+        "trades": 0,
+        "year_expectancy_r": {}
+      },
+      "passed": false,
+      "test_rows": 35136,
+      "threshold": 0.55,
+      "trades": [],
+      "train_log_loss": 0.6910251175220055,
+      "train_rows": 573091
+    },
+    "logistic_h288_threshold_0.60": {
+      "horizon_bars": 288,
+      "metrics": {
+        "after_tax_total_r": 0,
+        "bootstrap_lower_bound_r": null,
+        "delay_5m": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": null,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": null,
+          "trades": 0
+        },
+        "doubled_slippage": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": null,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": null,
+          "trades": 0
+        },
+        "gap_flagged_trades": 0,
+        "max_drawdown_r": 0.0,
+        "net_expectancy_r": null,
+        "net_total_r": 0,
+        "outcomes": {
+          "AMBIGUOUS_STOP_FIRST": 0,
+          "GAP_STOP": 0,
+          "STOP_HIT": 0,
+          "TARGET_HIT": 0,
+          "TIMEOUT": 0
+        },
+        "passes": {
+          "after_tax_positive": false,
+          "bootstrap_lower_bound_above_zero": false,
+          "delay_5m_positive": false,
+          "doubled_slippage_positive": false,
+          "drawdown_at_most_20R": true,
+          "net_expectancy_at_least_0_10R": false,
+          "positive_expectancy_in_two_thirds_years": false,
+          "profit_factor_at_least_1_50": true,
+          "trades_at_least_200": false
+        },
+        "positive_trades": 0,
+        "positive_year_fraction": 0.0,
+        "profit_factor": null,
+        "trades": 0,
+        "year_expectancy_r": {}
+      },
+      "passed": false,
+      "test_rows": 35136,
+      "threshold": 0.6,
+      "trades": [],
+      "train_log_loss": 0.6910251175220055,
+      "train_rows": 573091
+    },
+    "logistic_h48_threshold_0.50": {
+      "horizon_bars": 48,
+      "metrics": {
+        "after_tax_total_r": 0,
+        "bootstrap_lower_bound_r": null,
+        "delay_5m": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": null,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": null,
+          "trades": 0
+        },
+        "doubled_slippage": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": null,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": null,
+          "trades": 0
+        },
+        "gap_flagged_trades": 0,
+        "max_drawdown_r": 0.0,
+        "net_expectancy_r": null,
+        "net_total_r": 0,
+        "outcomes": {
+          "AMBIGUOUS_STOP_FIRST": 0,
+          "GAP_STOP": 0,
+          "STOP_HIT": 0,
+          "TARGET_HIT": 0,
+          "TIMEOUT": 0
+        },
+        "passes": {
+          "after_tax_positive": false,
+          "bootstrap_lower_bound_above_zero": false,
+          "delay_5m_positive": false,
+          "doubled_slippage_positive": false,
+          "drawdown_at_most_20R": true,
+          "net_expectancy_at_least_0_10R": false,
+          "positive_expectancy_in_two_thirds_years": false,
+          "profit_factor_at_least_1_50": true,
+          "trades_at_least_200": false
+        },
+        "positive_trades": 0,
+        "positive_year_fraction": 0.0,
+        "profit_factor": null,
+        "trades": 0,
+        "year_expectancy_r": {}
+      },
+      "passed": false,
+      "test_rows": 35376,
+      "threshold": 0.5,
+      "trades": [],
+      "train_log_loss": 0.6883724324137985,
+      "train_rows": 574771
+    },
+    "logistic_h48_threshold_0.55": {
+      "horizon_bars": 48,
+      "metrics": {
+        "after_tax_total_r": 0,
+        "bootstrap_lower_bound_r": null,
+        "delay_5m": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": null,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": null,
+          "trades": 0
+        },
+        "doubled_slippage": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": null,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": null,
+          "trades": 0
+        },
+        "gap_flagged_trades": 0,
+        "max_drawdown_r": 0.0,
+        "net_expectancy_r": null,
+        "net_total_r": 0,
+        "outcomes": {
+          "AMBIGUOUS_STOP_FIRST": 0,
+          "GAP_STOP": 0,
+          "STOP_HIT": 0,
+          "TARGET_HIT": 0,
+          "TIMEOUT": 0
+        },
+        "passes": {
+          "after_tax_positive": false,
+          "bootstrap_lower_bound_above_zero": false,
+          "delay_5m_positive": false,
+          "doubled_slippage_positive": false,
+          "drawdown_at_most_20R": true,
+          "net_expectancy_at_least_0_10R": false,
+          "positive_expectancy_in_two_thirds_years": false,
+          "profit_factor_at_least_1_50": true,
+          "trades_at_least_200": false
+        },
+        "positive_trades": 0,
+        "positive_year_fraction": 0.0,
+        "profit_factor": null,
+        "trades": 0,
+        "year_expectancy_r": {}
+      },
+      "passed": false,
+      "test_rows": 35376,
+      "threshold": 0.55,
+      "trades": [],
+      "train_log_loss": 0.6883724324137985,
+      "train_rows": 574771
+    },
+    "logistic_h48_threshold_0.60": {
+      "horizon_bars": 48,
+      "metrics": {
+        "after_tax_total_r": 0,
+        "bootstrap_lower_bound_r": null,
+        "delay_5m": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": null,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": null,
+          "trades": 0
+        },
+        "doubled_slippage": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": null,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": null,
+          "trades": 0
+        },
+        "gap_flagged_trades": 0,
+        "max_drawdown_r": 0.0,
+        "net_expectancy_r": null,
+        "net_total_r": 0,
+        "outcomes": {
+          "AMBIGUOUS_STOP_FIRST": 0,
+          "GAP_STOP": 0,
+          "STOP_HIT": 0,
+          "TARGET_HIT": 0,
+          "TIMEOUT": 0
+        },
+        "passes": {
+          "after_tax_positive": false,
+          "bootstrap_lower_bound_above_zero": false,
+          "delay_5m_positive": false,
+          "doubled_slippage_positive": false,
+          "drawdown_at_most_20R": true,
+          "net_expectancy_at_least_0_10R": false,
+          "positive_expectancy_in_two_thirds_years": false,
+          "profit_factor_at_least_1_50": true,
+          "trades_at_least_200": false
+        },
+        "positive_trades": 0,
+        "positive_year_fraction": 0.0,
+        "profit_factor": null,
+        "trades": 0,
+        "year_expectancy_r": {}
+      },
+      "passed": false,
+      "test_rows": 35376,
+      "threshold": 0.6,
+      "trades": [],
+      "train_log_loss": 0.6883724324137985,
+      "train_rows": 574771
+    }
+  },
+  "data": {
+    "five_minute_sha256": "c79b6c3f2b5a787274410da1f64e1e3940d6d63c4ee2de27c09f67e50788d334",
+    "gap_report_sha256": "4fd2993758e33810c4996efa53c470d160d9cf843770b21a25adcc7b29a35083",
+    "one_minute_sha256": "c98810893bb61fcdf436ea9c3818bb097813548eb0f44fe46651b3d828244701",
+    "quality_report_sha256": "e8f1f64be4fc53b6bff83e3440888cdc243841cfebb06b4d5f74d98455fdffab"
+  },
+  "development_only": true,
+  "fresh_period": {
+    "end_ms": 1793491200000,
+    "start_ms": 1782864000000
+  },
+  "protected_holdout_accessed": false,
+  "protocol_sha256": "639b714980ae335b2e0764c8f4433964e630763cf390605d7a903303de4a2b1a",
+  "schema": "alphalens.autonomous-research-v4.result.v1"
+}

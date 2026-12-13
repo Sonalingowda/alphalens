@@ -1,0 +1,2206 @@
+{
+  "expected_month_count": 70,
+  "protected_holdout_accessed": false,
+  "quality_passed": false,
+  "schema": "alphalens.binance.archive-quality.v1",
+  "scope": "BTCUSDT spot, Jan 2021 through Oct 2026 inclusive",
+  "source": "https://data.binance.vision/",
+  "summaries": {
+    "spot_1m": {
+      "all_archives_passed": false,
+      "archive_count": 70,
+      "archives": [
+        {
+          "bytes": 2399851,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2021-01.zip",
+          "first_timestamp_ms": 1609459200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1612137540000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "9364a063efa0604d5b9d2536fb68f922da5afa3d8f94a26a527471a1e2f87801",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2157176,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2021-02.zip",
+          "first_timestamp_ms": 1612137600000,
+          "gap_count": 1,
+          "gaps": [
+            {
+              "missing_candle_count": 79,
+              "next_timestamp_ms": 1613019600000,
+              "previous_timestamp_ms": 1613014800000
+            }
+          ],
+          "last_timestamp_ms": 1614556740000,
+          "quality_passed": false,
+          "rows": 40241,
+          "sha256": "21723e4951ba30037cb8417278b7cf4a38d47c625b1cb5ac97864d539ae6d407",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2375057,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2021-03.zip",
+          "first_timestamp_ms": 1614556800000,
+          "gap_count": 1,
+          "gaps": [
+            {
+              "missing_candle_count": 90,
+              "next_timestamp_ms": 1615001400000,
+              "previous_timestamp_ms": 1614995940000
+            }
+          ],
+          "last_timestamp_ms": 1617235140000,
+          "quality_passed": false,
+          "rows": 44550,
+          "sha256": "54387ec23e27440b220c693b94e97c21dbb3a82d3b7606fd8cfe9f40a69cc85b",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2265385,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2021-04.zip",
+          "first_timestamp_ms": 1617235200000,
+          "gap_count": 2,
+          "gaps": [
+            {
+              "missing_candle_count": 150,
+              "next_timestamp_ms": 1618893000000,
+              "previous_timestamp_ms": 1618883940000
+            },
+            {
+              "missing_candle_count": 284,
+              "next_timestamp_ms": 1619340300000,
+              "previous_timestamp_ms": 1619323200000
+            }
+          ],
+          "last_timestamp_ms": 1619827140000,
+          "quality_passed": false,
+          "rows": 42766,
+          "sha256": "016ea34ee7e52c4783c1e03ec65c710361c1ccf228d3a4c0b44a4d0baa859641",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2407992,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2021-05.zip",
+          "first_timestamp_ms": 1619827200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1622505540000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "afed5ec95ede42509edb5ffce2d64c4af0916cac9878df99b8bb15c8e7d1488a",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2299606,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2021-06.zip",
+          "first_timestamp_ms": 1622505600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1625097540000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "29ff5a78be8701d67376d480041f93957f5d26b3435c9feb48001a77ac973c62",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2322442,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2021-07.zip",
+          "first_timestamp_ms": 1625097600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1627775940000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "b7befce6203924e3c782ad19859bbe7d4fe38a2bd2d525101235cc6fc6fc10a8",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2309698,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2021-08.zip",
+          "first_timestamp_ms": 1627776000000,
+          "gap_count": 1,
+          "gaps": [
+            {
+              "missing_candle_count": 270,
+              "next_timestamp_ms": 1628836200000,
+              "previous_timestamp_ms": 1628819940000
+            }
+          ],
+          "last_timestamp_ms": 1630454340000,
+          "quality_passed": false,
+          "rows": 44370,
+          "sha256": "8e886c3aeb7eb625493e875bfaf181eeb5a316dad424c86d042ad2c73cad563b",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2172157,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2021-09.zip",
+          "first_timestamp_ms": 1630454400000,
+          "gap_count": 1,
+          "gaps": [
+            {
+              "missing_candle_count": 120,
+              "next_timestamp_ms": 1632906000000,
+              "previous_timestamp_ms": 1632898740000
+            }
+          ],
+          "last_timestamp_ms": 1633046340000,
+          "quality_passed": false,
+          "rows": 43080,
+          "sha256": "27edb4a4623701ba3c5b3f6d4de1848964abb31188036236827fd28cf9bdb853",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2259946,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2021-10.zip",
+          "first_timestamp_ms": 1633046400000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1635724740000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "aad7e2fa6d48c33098b61ac5f7dbbbb4d4234222b5a5ebb4e9b1bbced7670f3f",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2183167,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2021-11.zip",
+          "first_timestamp_ms": 1635724800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1638316740000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "cb4cf36e1590663a803b28261189a719fd00bc1d8eef672378df02a934862df2",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2242006,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2021-12.zip",
+          "first_timestamp_ms": 1638316800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1640995140000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "2b6c79547da2d87e6735d29fcb2d75f0e15c9cbfcec6396c8d8f20b3632d8e0b",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2229634,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2022-01.zip",
+          "first_timestamp_ms": 1640995200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1643673540000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "ce0e16e834331e70b3041677c7f409818d5904bb59cb7b880695e4cacd34fc09",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2011133,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2022-02.zip",
+          "first_timestamp_ms": 1643673600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1646092740000,
+          "quality_passed": true,
+          "rows": 40320,
+          "sha256": "748844587c78902e4c35886620197053ee39f3e7104fbdcbfde00fe829bbfd1a",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2207992,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2022-03.zip",
+          "first_timestamp_ms": 1646092800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1648771140000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "f8a05f6657cb7f8ac41c047bae65bff74703f058f56517dca28a817d390b82d3",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2103010,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2022-04.zip",
+          "first_timestamp_ms": 1648771200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1651363140000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "6e840c81076ac25e6acdbfe4aaeb7aa8b1895a70d8111a3c2908c5134072f097",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2216492,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2022-05.zip",
+          "first_timestamp_ms": 1651363200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1654041540000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "154311f08aa264e233b0c7b472aa490c8cfd1b6083ba86cf6c18134e50536b89",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2158139,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2022-06.zip",
+          "first_timestamp_ms": 1654041600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1656633540000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "0ced8899e9c3b2c098e1c5fc4993250bac22d8684d2d38404310351f35e32c0c",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2298791,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2022-07.zip",
+          "first_timestamp_ms": 1656633600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1659311940000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "b7b9100066d75037063d0798b91fab91d62c348a21888ace2363a75a6089e7cc",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2318381,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2022-08.zip",
+          "first_timestamp_ms": 1659312000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1661990340000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "7517a604803c40cd38b29fb490d7bce83d01e1e4ac9e9ae2bcd52adaea55a291",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2260540,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2022-09.zip",
+          "first_timestamp_ms": 1661990400000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1664582340000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "72b22ae8bbb91342c672c2915680729ce2e7223d21386de08d4af906e6bb0713",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2300603,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2022-10.zip",
+          "first_timestamp_ms": 1664582400000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1667260740000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "5c9497d81e565c88256b1b17e86bc7257fc1f4a133ec50109c6a5a9bbd180f3f",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2241831,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2022-11.zip",
+          "first_timestamp_ms": 1667260800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1669852740000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "7b7463638505f303ea91ababadff27bbb46c6d448428f99288f5faf790250a71",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2261860,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2022-12.zip",
+          "first_timestamp_ms": 1669852800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1672531140000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "38f93ad56a5f13491094b0ef965f03cea2d6097cc72b7179489b7d60d5fd446b",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2304509,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2023-01.zip",
+          "first_timestamp_ms": 1672531200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1675209540000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "664116c2f33465d191684887f0d4834c02eb0a2635ada43eca855a99e6b6b0c5",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2109501,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2023-02.zip",
+          "first_timestamp_ms": 1675209600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1677628740000,
+          "quality_passed": true,
+          "rows": 40320,
+          "sha256": "bff03104aa247f791a12a122336cb8c928e19fea5b74276d83a248878b9a619a",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2300446,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2023-03.zip",
+          "first_timestamp_ms": 1677628800000,
+          "gap_count": 1,
+          "gaps": [
+            {
+              "missing_candle_count": 80,
+              "next_timestamp_ms": 1679666400000,
+              "previous_timestamp_ms": 1679661540000
+            }
+          ],
+          "last_timestamp_ms": 1680307140000,
+          "quality_passed": false,
+          "rows": 44560,
+          "sha256": "5591171a15f210af647a2fb68ab8cbad45a3a595cfe9a0eec9d06e5e84928bec",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2064504,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2023-04.zip",
+          "first_timestamp_ms": 1680307200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1682899140000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "c71baedea84f9fc1a0ad297b383505b1cb84c0a7fc111caa149aa6fb2defa5da",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2111728,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2023-05.zip",
+          "first_timestamp_ms": 1682899200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1685577540000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "c83bd079dc67b9e542d07fe9491f8b1bf513185d6d7cc4ce17710f21c8d0037b",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2043702,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2023-06.zip",
+          "first_timestamp_ms": 1685577600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1688169540000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "d8cf5d1817fa1d8cba8eaf4d189614cf05b15d7233e9e29a0156d2dee2cfaad1",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2033186,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2023-07.zip",
+          "first_timestamp_ms": 1688169600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1690847940000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "8f32a4ef47bd758b33bfaf680a71792f8d97ca4d89ae55ff3d2272cc3974560c",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2018512,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2023-08.zip",
+          "first_timestamp_ms": 1690848000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1693526340000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "b4d775d24d905660d8ad00bfa1fc0157ec83c4b4f0c4aacca8818dad5d17c6c6",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 1967613,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2023-09.zip",
+          "first_timestamp_ms": 1693526400000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1696118340000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "22333eaa3f971ad0686c02532b7b23d02e5e32c298d9bf4fa55894fbb755da99",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2099200,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2023-10.zip",
+          "first_timestamp_ms": 1696118400000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1698796740000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "9e854972545806398d124571916348238ce39961072730c200cca3c2e0bd50a3",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2056098,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2023-11.zip",
+          "first_timestamp_ms": 1698796800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1701388740000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "4b1462878f31fd736385b761f6bb0a3f525936a6ae9f5f52c3e3b95ee2df35b4",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2144300,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2023-12.zip",
+          "first_timestamp_ms": 1701388800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1704067140000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "c8b684a66b5ddbb58bf116251359c2dd83a07ce46791f4caa16dd4301eb17636",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2169570,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2024-01.zip",
+          "first_timestamp_ms": 1704067200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1706745540000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "40b78258091a468f8756843f207f5913eafc1d6e756c40a78711320d93fa5e75",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2013843,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2024-02.zip",
+          "first_timestamp_ms": 1706745600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1709251140000,
+          "quality_passed": true,
+          "rows": 41760,
+          "sha256": "431132e0db8b9fe6e5c93c8e9ba3ae37dbcfa0edcdd57618b1b78ac18d14be79",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2221094,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2024-03.zip",
+          "first_timestamp_ms": 1709251200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1711929540000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "a9af86295eae839f1d072643c67eed7fcc47bb1d82c12ef312d041eec9511e7b",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2120723,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2024-04.zip",
+          "first_timestamp_ms": 1711929600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1714521540000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "753040cbfaa72bf9b1fdc6253a3b521a9a174a664dfd0929a556be327b016bc6",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2144250,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2024-05.zip",
+          "first_timestamp_ms": 1714521600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1717199940000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "0f709143f66a09acc430d24a5f27f9accd52689c23ce10f2c0b6ea26997bfa8a",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2018857,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2024-06.zip",
+          "first_timestamp_ms": 1717200000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1719791940000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "90f4fc3f55918787848c71f4cd0f2f1a5851bbffaf6392e76e9ab555b7479d2b",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2141506,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2024-07.zip",
+          "first_timestamp_ms": 1719792000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1722470340000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "9cfd749fd2027a0c6f261bed607b49dd1256369fb41b784934544a3676f8162e",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2164472,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2024-08.zip",
+          "first_timestamp_ms": 1722470400000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1725148740000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "6a1cac2a5482132dc5a030534aa028e2becc560877f2b93b7add90194f576c42",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2049758,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2024-09.zip",
+          "first_timestamp_ms": 1725148800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1727740740000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "1e30f6091b05eeb7b0449735d749354b81ab429ab1449bae82a21e316db8eac3",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2121607,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2024-10.zip",
+          "first_timestamp_ms": 1727740800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1730419140000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "13f7f9f9bed652fd152422246cfbcaefa6223692c5c37fb3ca4e72f45501e607",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2146495,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2024-11.zip",
+          "first_timestamp_ms": 1730419200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1733011140000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "c30a63bd0e8a77f2d18a2a019272b907f29a84fd5378796cf9333b041edcb12b",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2218893,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2024-12.zip",
+          "first_timestamp_ms": 1733011200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1735689540000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "58fef0b7c7abce7a0201efd04ed3732f236f607f3fcecf228fb8384cad1ae2c1",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 2222830,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2025-01.zip",
+          "first_timestamp_ms": 1735689600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1738367940000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "8d028b2f91aad57d6b693d44449c93f9c4b7044f55f298c8a3ac40ab676dafac",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 1993970,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2025-02.zip",
+          "first_timestamp_ms": 1738368000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1740787140000,
+          "quality_passed": true,
+          "rows": 40320,
+          "sha256": "26b3795072983a66bdbe8327e0d5e71069bdd5ca831d4da3850ba68ef7a991ef",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2215591,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2025-03.zip",
+          "first_timestamp_ms": 1740787200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1743465540000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "e333601b6c721434f3cdd6670ffde2371bef7946572864c49ba6431a690ab1ca",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2120466,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2025-04.zip",
+          "first_timestamp_ms": 1743465600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1746057540000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "4103d48887f9f5ec04144b190314ec31db9e3094674e5d53a3436b338854848f",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2184868,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2025-05.zip",
+          "first_timestamp_ms": 1746057600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1748735940000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "7f95bf97e3ccfbb55cd002f124a54dc1726ced7cfd54e6fd200e59845ca95d5c",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2074513,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2025-06.zip",
+          "first_timestamp_ms": 1748736000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1751327940000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "f95f6169e253d38fb321c87984c827878634250cdcc3ff84fc3507f036bcabbd",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2136490,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2025-07.zip",
+          "first_timestamp_ms": 1751328000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1754006340000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "3377e023fe252418cfaf46c9e23b3f0d1e56fb2fd89b4191fc66262b947a0ee2",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2150048,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2025-08.zip",
+          "first_timestamp_ms": 1754006400000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1756684740000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "11da1c7db8949cbdcbb757531756eda55f2a3d663cfac671c5d1a8a87911318f",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2045189,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2025-09.zip",
+          "first_timestamp_ms": 1756684800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1759276740000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "52bb4a4a52afbcc0af77e3eb92c114bf810982ca63bf02f8fe15062e59c5f44b",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2216628,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2025-10.zip",
+          "first_timestamp_ms": 1759276800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1761955140000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "985d878cacbfdde85c9e0da2e8830ab913fe01bfdcde6e488563d8194df11f6b",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2165376,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2025-11.zip",
+          "first_timestamp_ms": 1761955200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1764547140000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "c54159d1216ab07f040a96d6678748e8746ac4200cba373fb6b758f2cdd1e5e5",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2154846,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2025-12.zip",
+          "first_timestamp_ms": 1764547200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1767225540000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "7b47647352b01356dcd678a1438efb8baac03ed798785ed2179d428aab0cca9b",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2127988,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2026-01.zip",
+          "first_timestamp_ms": 1767225600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1769903940000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "d28b369da32a6ea84ba0af517b1847ab67b2fcc1e0e111c1b24d56ae07240cb9",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2021779,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2026-02.zip",
+          "first_timestamp_ms": 1769904000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1772323140000,
+          "quality_passed": true,
+          "rows": 40320,
+          "sha256": "cee2e913ed07e02834e2387c65ca430fe3576f620588bad8a02229238f385407",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2213444,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2026-03.zip",
+          "first_timestamp_ms": 1772323200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1775001540000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "a2c1e689d39aa7877e218f436f15162e9a4436778a377d32e9d9b81b081381cd",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2088776,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2026-04.zip",
+          "first_timestamp_ms": 1775001600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1777593540000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "318afd4f5acfbcfbb40fbe727a77eee8e9e7b54d8941589c78a32283d90b4a01",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2120776,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2026-05.zip",
+          "first_timestamp_ms": 1777593600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1780271940000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "62983d93c35e26ec6c29116c629e443b7ddfe3d301aca83331ff58112199d8d0",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2092027,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2026-06.zip",
+          "first_timestamp_ms": 1780272000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1782863940000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "c8e1d5e70b766dd2312fc9cd7085785bb25708e27e75c21a5a5aaba61a6d07f5",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2112275,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2026-07.zip",
+          "first_timestamp_ms": 1782864000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1785542340000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "3ef15c84353da48e1c7c5fd99b9751cb036bf8986ed47f7cd1be63359c0d4f6b",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2084946,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2026-08.zip",
+          "first_timestamp_ms": 1785542400000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1788220740000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "acab442e02745177063031d402929703ae983715010064b40cf811c4beb843d4",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2054117,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2026-09.zip",
+          "first_timestamp_ms": 1788220800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1790812740000,
+          "quality_passed": true,
+          "rows": 43200,
+          "sha256": "7a021fb5981cfdb1a56457d68fa81360ab27350c981ddfe63112b2322df44b56",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 2111822,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-1m-2026-10.zip",
+          "first_timestamp_ms": 1790812800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1793491140000,
+          "quality_passed": true,
+          "rows": 44640,
+          "sha256": "17168f260306752e39177a6c038bb8952f52bf08ff20e36d8da6068732621f1c",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        }
+      ],
+      "rows": 3066127
+    },
+    "spot_5m": {
+      "all_archives_passed": false,
+      "archive_count": 70,
+      "archives": [
+        {
+          "bytes": 502729,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2021-01.zip",
+          "first_timestamp_ms": 1609459200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1612137300000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "5eda1c9f22259d37f6602ca3ee8072a670131939c7a4bc7e048a2a0077e03d6f",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 452415,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2021-02.zip",
+          "first_timestamp_ms": 1612137600000,
+          "gap_count": 1,
+          "gaps": [
+            {
+              "missing_candle_count": 15,
+              "next_timestamp_ms": 1613019600000,
+              "previous_timestamp_ms": 1613014800000
+            }
+          ],
+          "last_timestamp_ms": 1614556500000,
+          "quality_passed": false,
+          "rows": 8049,
+          "sha256": "64cacfee55b7e73d6728a6e7cf32b03be2f205c06ad27a99889f002d0c853769",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 498443,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2021-03.zip",
+          "first_timestamp_ms": 1614556800000,
+          "gap_count": 1,
+          "gaps": [
+            {
+              "missing_candle_count": 18,
+              "next_timestamp_ms": 1615001400000,
+              "previous_timestamp_ms": 1614995700000
+            }
+          ],
+          "last_timestamp_ms": 1617234900000,
+          "quality_passed": false,
+          "rows": 8910,
+          "sha256": "d67c748616c67d16d92695e42c32084818adf53100931f7d6bb01d1c6a21cf65",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 475842,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2021-04.zip",
+          "first_timestamp_ms": 1617235200000,
+          "gap_count": 2,
+          "gaps": [
+            {
+              "missing_candle_count": 30,
+              "next_timestamp_ms": 1618893000000,
+              "previous_timestamp_ms": 1618883700000
+            },
+            {
+              "missing_candle_count": 56,
+              "next_timestamp_ms": 1619340300000,
+              "previous_timestamp_ms": 1619323200000
+            }
+          ],
+          "last_timestamp_ms": 1619826900000,
+          "quality_passed": false,
+          "rows": 8554,
+          "sha256": "e365a42f9b3cd6262110977b37d341f90e339ef5b617de2d90c945c53a930854",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 504630,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2021-05.zip",
+          "first_timestamp_ms": 1619827200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1622505300000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "1c6ef655c4cd33fa6777ad02e60a78ffc254a69a217a22a56e57c125faf20b6b",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 482776,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2021-06.zip",
+          "first_timestamp_ms": 1622505600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1625097300000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "de8a478e5e30da06250976df98bf0a8b3aa040c4667334263f7c126097665bdb",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 488756,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2021-07.zip",
+          "first_timestamp_ms": 1625097600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1627775700000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "fbd9221353c0471581c7b7e3bec7538c79e3472da2bf30cfdee4f766dbf28e73",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 485921,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2021-08.zip",
+          "first_timestamp_ms": 1627776000000,
+          "gap_count": 1,
+          "gaps": [
+            {
+              "missing_candle_count": 54,
+              "next_timestamp_ms": 1628836200000,
+              "previous_timestamp_ms": 1628819700000
+            }
+          ],
+          "last_timestamp_ms": 1630454100000,
+          "quality_passed": false,
+          "rows": 8874,
+          "sha256": "ad8168331b2f0c83e7d4dea149b09881d5f4ecb0e6c7049f8637f2ef5a6dbf78",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 459071,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2021-09.zip",
+          "first_timestamp_ms": 1630454400000,
+          "gap_count": 1,
+          "gaps": [
+            {
+              "missing_candle_count": 24,
+              "next_timestamp_ms": 1632906000000,
+              "previous_timestamp_ms": 1632898500000
+            }
+          ],
+          "last_timestamp_ms": 1633046100000,
+          "quality_passed": false,
+          "rows": 8616,
+          "sha256": "73eef8294b704bcde8f35cf26098c79cc50591e49a65a970eff97ac10e78fac1",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 477592,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2021-10.zip",
+          "first_timestamp_ms": 1633046400000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1635724500000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "cf28329e5f490ccb0e6759b8f66930a7397e65c2d8f5c4dfd727f44a54bbfae4",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 461307,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2021-11.zip",
+          "first_timestamp_ms": 1635724800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1638316500000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "69725bd82baef5339e32c773937966ec413648dfaf985741f9be730b9cddd915",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 473801,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2021-12.zip",
+          "first_timestamp_ms": 1638316800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1640994900000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "17c2731a870d09d0ea1345b9af40234fae47c947ff373499799169cdfda3b41c",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 471666,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2022-01.zip",
+          "first_timestamp_ms": 1640995200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1643673300000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "be1f2f943b365b9b00c1be4cbcb7c631990318baf36e7a4d8410ea9dc7bc1cda",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 426425,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2022-02.zip",
+          "first_timestamp_ms": 1643673600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1646092500000,
+          "quality_passed": true,
+          "rows": 8064,
+          "sha256": "3cdb10f37876bb53487a5f68bdb00f87a2fa0dba0706133264bfcb5170d35cdd",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 470542,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2022-03.zip",
+          "first_timestamp_ms": 1646092800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1648770900000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "e980799352cf0447752d97a20704ffdcce18544525743a4d3ec9dc076cc25765",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 451680,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2022-04.zip",
+          "first_timestamp_ms": 1648771200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1651362900000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "a738199ee22e198fd9e51a7ecbcbd656c11603a530750ba26efa4c13d891ecd6",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 472624,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2022-05.zip",
+          "first_timestamp_ms": 1651363200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1654041300000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "9e342e114551ef3598fb1bf9d385878861878b9c9c42714eca82e867a9feda81",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 458989,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2022-06.zip",
+          "first_timestamp_ms": 1654041600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1656633300000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "5d4ef9d9fd134a239daebe1cd9261da7379991503d3093a0848d85c6172c9ab0",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 484900,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2022-07.zip",
+          "first_timestamp_ms": 1656633600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1659311700000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "f55cca50df856fdf179a2193e1bcf4507bc27a296042486e023814c3b21c62c7",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 487491,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2022-08.zip",
+          "first_timestamp_ms": 1659312000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1661990100000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "d65ea001b11191e31f6637f5893155273fcd02da3b269b9296007fbc1d49513e",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 475148,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2022-09.zip",
+          "first_timestamp_ms": 1661990400000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1664582100000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "87208eb2b3b67f105b40ebff1a5eb81ca1d377ddd70936eecf224bafcee4e5b9",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 484426,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2022-10.zip",
+          "first_timestamp_ms": 1664582400000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1667260500000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "b94e591ff353f2001d801ffcd2d7e2e2649f9efed49ac636f19a241ead90e19e",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 472167,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2022-11.zip",
+          "first_timestamp_ms": 1667260800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1669852500000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "928433fc8313bc1616a2c5ca79b78525bb09ea2ca84a81c66500cdfb6bcccc40",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 477480,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2022-12.zip",
+          "first_timestamp_ms": 1669852800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1672530900000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "3e1195cefa671991251ab5e1f606b9d7f7b7279dfd7efd033ae1aca2190ff698",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 485503,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2023-01.zip",
+          "first_timestamp_ms": 1672531200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1675209300000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "0b77520b2fc89c896430fd885bda345a808d61a512ef34ce62cf6a150b81e9ff",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 443952,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2023-02.zip",
+          "first_timestamp_ms": 1675209600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1677628500000,
+          "quality_passed": true,
+          "rows": 8064,
+          "sha256": "337dd3741251bafe88c6e6faf39bcb89b75b6504f9d5ddc67221ee9371a7e7d4",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 486093,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2023-03.zip",
+          "first_timestamp_ms": 1677628800000,
+          "gap_count": 1,
+          "gaps": [
+            {
+              "missing_candle_count": 16,
+              "next_timestamp_ms": 1679666400000,
+              "previous_timestamp_ms": 1679661300000
+            }
+          ],
+          "last_timestamp_ms": 1680306900000,
+          "quality_passed": false,
+          "rows": 8912,
+          "sha256": "840da3f1dba73d44c483b2c600528ee845366a8f2dec3db1d0be9e128741ec19",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 446470,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2023-04.zip",
+          "first_timestamp_ms": 1680307200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1682898900000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "0ce744f9e9712a818b0090572d5541b83c2acec7d67de808ee5a66ff4299b008",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 458040,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2023-05.zip",
+          "first_timestamp_ms": 1682899200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1685577300000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "d288014d0cde16c31d524dc63a9ed779de6c1a65e08df6b069ced8b688da21e4",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 443755,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2023-06.zip",
+          "first_timestamp_ms": 1685577600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1688169300000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "781415877a1eaf4b376351bb3dc3cc31bc941b009a7b89a6a833cb6fb757279f",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 446813,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2023-07.zip",
+          "first_timestamp_ms": 1688169600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1690847700000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "88859cd91277f3e0c9df85bb66f5c2d91273612a7ccd60e2a4be86ea3cc4b84c",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 443882,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2023-08.zip",
+          "first_timestamp_ms": 1690848000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1693526100000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "a36e0b195d907bf100788f48ebae360ade5a31066bdee8469f610b802ff8e8f0",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 431662,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2023-09.zip",
+          "first_timestamp_ms": 1693526400000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1696118100000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "4058d18e256eb96841c67cb6e27375f0dcee6d2d425b4ad5907f055890ca5761",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 455417,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2023-10.zip",
+          "first_timestamp_ms": 1696118400000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1698796500000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "6a14d2b75ad5020d56c12cd17e90e6661023f34a12fa4173364fd26a9879ae56",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 444556,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2023-11.zip",
+          "first_timestamp_ms": 1698796800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1701388500000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "dcf1c619885ca4fc351b4c990afe850141563f09e61b386a8d9151ea402575e2",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 462569,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2023-12.zip",
+          "first_timestamp_ms": 1701388800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1704066900000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "8e3b780eddcff7f19f24f25d799b2affe03113b90457b8caa22a454f065fbf56",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 465498,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2024-01.zip",
+          "first_timestamp_ms": 1704067200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1706745300000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "a375f811f672ad70de97af533f6e70181647a9e978838b451ac17d5c17313ad8",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 434210,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2024-02.zip",
+          "first_timestamp_ms": 1706745600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1709250900000,
+          "quality_passed": true,
+          "rows": 8352,
+          "sha256": "4bbed105653be96229f6678b3ce3df7366a6ced5aea32285da2bf62ac5f890ed",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 474003,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2024-03.zip",
+          "first_timestamp_ms": 1709251200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1711929300000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "fd3670210b38640ee9562b7761879fae8cfed3beec7d7313b868cf618ca4c72a",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 454656,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2024-04.zip",
+          "first_timestamp_ms": 1711929600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1714521300000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "b41c6d2703ee9e4c8167de082dcd363fac39ed176ebe9eacf7f0109e284a5948",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 462542,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2024-05.zip",
+          "first_timestamp_ms": 1714521600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1717199700000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "3a9c810274f38b18abda912c3446df51cb160c4c0e376655fb7defb1cacf5de2",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 440069,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2024-06.zip",
+          "first_timestamp_ms": 1717200000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1719791700000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "627dd48125d89759e498d2db2e523166787bda4dd9a64ca56abf9fba235ba71e",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 461448,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2024-07.zip",
+          "first_timestamp_ms": 1719792000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1722470100000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "7fcfb7aa22c344f0c6bb0a7d2ae2dbfd1a1e597fc80806daa341068dfdab6586",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 464434,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2024-08.zip",
+          "first_timestamp_ms": 1722470400000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1725148500000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "4ead243e5f862df551e12815d8ddc4c67da711fda253325c36f83a1ff3ef36d7",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 441999,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2024-09.zip",
+          "first_timestamp_ms": 1725148800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1727740500000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "a9989fa72ee8eba72cdd79b0e251652fcd456a31548a3014a8660b65405bc67a",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 458990,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2024-10.zip",
+          "first_timestamp_ms": 1727740800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1730418900000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "5cd2d0dcc2dc193fc7b31be69166021fca41b9fce61ab6a0771ce00db864c327",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 458714,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2024-11.zip",
+          "first_timestamp_ms": 1730419200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1733010900000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "72851d323b0d43f7c8cdf177ca85ded66ec511ed3b1a53e63cca0d2501c75bc0",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 474874,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2024-12.zip",
+          "first_timestamp_ms": 1733011200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1735689300000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "0a2f70744f9244a066ab4ced934a725d85b247e917cfe22ada218435c1573301",
+          "timestamp_units": [
+            "milliseconds"
+          ]
+        },
+        {
+          "bytes": 477793,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2025-01.zip",
+          "first_timestamp_ms": 1735689600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1738367700000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "4ed2edba26630a98b6ac6102b41dad00e1542640336f0d571c5a7394b39df983",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 428947,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2025-02.zip",
+          "first_timestamp_ms": 1738368000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1740786900000,
+          "quality_passed": true,
+          "rows": 8064,
+          "sha256": "a4859a5b4ad31f41f3ffad1d9a044154ff529c41983b76432ef3f10981b32415",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 475553,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2025-03.zip",
+          "first_timestamp_ms": 1740787200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1743465300000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "1eb1fb0c76a0e8302abdec42d54b844bd3c3d6d7e6e69ae434aaa1dea445d54d",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 456750,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2025-04.zip",
+          "first_timestamp_ms": 1743465600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1746057300000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "3ba9f1fd519bad5f190dfe0acda0dd57f904ad5eb848378be329b43cf69b5041",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 473236,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2025-05.zip",
+          "first_timestamp_ms": 1746057600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1748735700000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "a1f4381240c422cda18464a054b34f75bb32bc5bb9137306e6c9d412e1b160aa",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 452618,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2025-06.zip",
+          "first_timestamp_ms": 1748736000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1751327700000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "7c005bb32458cc9c797244c49d2be734f626561fb40031fba4b86831e95f06d9",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 466153,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2025-07.zip",
+          "first_timestamp_ms": 1751328000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1754006100000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "8e4890be772dee102d3f5051fc9da5786f1f5203fd5bf251f47d5d8abcf79209",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 467590,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2025-08.zip",
+          "first_timestamp_ms": 1754006400000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1756684500000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "532cd96e6dad9950b359f43bd308dc7e72b36c236875002b594d1eb5dc4d7639",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 448044,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2025-09.zip",
+          "first_timestamp_ms": 1756684800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1759276500000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "5ff19de79c102825f41d85810660c2ea339c6c6ef407bae5991870741b975fd8",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 479009,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2025-10.zip",
+          "first_timestamp_ms": 1759276800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1761954900000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "079e33529c01dfd219ce79428d3c5ff5ef9814005be6ccd091ffe73580607fd2",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 463951,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2025-11.zip",
+          "first_timestamp_ms": 1761955200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1764546900000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "470e5eecf5c2fb18390f5234897f71d9cec61e2bf31d0152948ce985e0ae583d",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 467107,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2025-12.zip",
+          "first_timestamp_ms": 1764547200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1767225300000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "5f1f3ad19c8f79fe1f5f8e009bf55fcef306c60990a18d0a75d3b568628c2083",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 463510,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2026-01.zip",
+          "first_timestamp_ms": 1767225600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1769903700000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "0b95c0dd7a22e374604527581a896930058e6d5426e55d34c9ec3e118a6b979e",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 431551,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2026-02.zip",
+          "first_timestamp_ms": 1769904000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1772322900000,
+          "quality_passed": true,
+          "rows": 8064,
+          "sha256": "329314be85423f40b4ddcc77bde1c78c71bd8a7ff5915f342bf972b949e71e34",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 475234,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2026-03.zip",
+          "first_timestamp_ms": 1772323200000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1775001300000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "e4a615e1558cd80acff53593a4659d3addc933bdbed1149ed252b8588aaccb3c",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 451938,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2026-04.zip",
+          "first_timestamp_ms": 1775001600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1777593300000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "396a694802d5ce56b78e770d534182ba2b0931932fdd0ced5d5ebbf18fa6398a",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 461377,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2026-05.zip",
+          "first_timestamp_ms": 1777593600000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1780271700000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "06525e8a806eb976d9a9e1e71ccd324033e7cb95f69c8c9b8adf8265ac1e0194",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 449138,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2026-06.zip",
+          "first_timestamp_ms": 1780272000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1782863700000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "963dd95de6dc9c49727d1c3fb8c4746a22709b2f2abc014f088cdf4571be3b3b",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 457771,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2026-07.zip",
+          "first_timestamp_ms": 1782864000000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1785542100000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "425f6e1a0de85dc99d8a7f17924bcb210c8f92100fb71e5993e1d197577b7053",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 454643,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2026-08.zip",
+          "first_timestamp_ms": 1785542400000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1788220500000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "85b174d0c091ab904341f1cce2f31fd88ebd0f10631678238756aa72d5d9897a",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 444933,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2026-09.zip",
+          "first_timestamp_ms": 1788220800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1790812500000,
+          "quality_passed": true,
+          "rows": 8640,
+          "sha256": "4106fc73698fd1851b1821cd0293adc6304f86f0c2e72244e15c41f63c2bde08",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        },
+        {
+          "bytes": 458437,
+          "duplicate_count": 0,
+          "file": "BTCUSDT-5m-2026-10.zip",
+          "first_timestamp_ms": 1790812800000,
+          "gap_count": 0,
+          "gaps": [],
+          "last_timestamp_ms": 1793490900000,
+          "quality_passed": true,
+          "rows": 8928,
+          "sha256": "c7f1aaa8f8b709eab248d447c8f54e60dfc2134909db6fe9ec31408fd8d63490",
+          "timestamp_units": [
+            "microseconds"
+          ]
+        }
+      ],
+      "rows": 613227
+    }
+  }
+}

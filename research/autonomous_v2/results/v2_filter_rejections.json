@@ -1,0 +1,187 @@
+{
+  "all_selected_totals": {
+    "accepted_trades": 7,
+    "execution_filter.cost_gate": 671,
+    "execution_filter.executed": 7,
+    "execution_filter.one_open_signal_suppression": 1,
+    "signal_candidates": 678,
+    "signal_filter.atr_unavailable": 14,
+    "signal_filter.lookback_rebuild": 562,
+    "signal_filter.recovery_confirmation": 787,
+    "signal_filter.signal_pass": 678,
+    "signal_filter.sweep_low": 154457
+  },
+  "family_totals": {
+    "sweep_reversal": {
+      "accepted_trades": 7,
+      "execution_filter.cost_gate": 671,
+      "execution_filter.executed": 7,
+      "execution_filter.one_open_signal_suppression": 1,
+      "signal_candidates": 678,
+      "signal_filter.atr_unavailable": 14,
+      "signal_filter.lookback_rebuild": 562,
+      "signal_filter.recovery_confirmation": 787,
+      "signal_filter.signal_pass": 678,
+      "signal_filter.sweep_low": 154457
+    }
+  },
+  "folds": [
+    {
+      "counts": {
+        "accepted_trades": 2,
+        "execution_filter.cost_gate": 176,
+        "execution_filter.executed": 2,
+        "execution_filter.one_open_signal_suppression": 1,
+        "signal_candidates": 178,
+        "signal_filter.atr_unavailable": 14,
+        "signal_filter.lookback_rebuild": 562,
+        "signal_filter.recovery_confirmation": 112,
+        "signal_filter.signal_pass": 178,
+        "signal_filter.sweep_low": 51011
+      },
+      "family": "sweep_reversal",
+      "selected_variant": "SR06",
+      "test_start_ms": 1672531200000
+    },
+    {
+      "counts": {
+        "accepted_trades": 1,
+        "execution_filter.cost_gate": 216,
+        "execution_filter.executed": 1,
+        "signal_candidates": 217,
+        "signal_filter.recovery_confirmation": 245,
+        "signal_filter.signal_pass": 217,
+        "signal_filter.sweep_low": 52241
+      },
+      "family": "sweep_reversal",
+      "selected_variant": "SR04",
+      "test_start_ms": 1688169600000
+    },
+    {
+      "counts": {
+        "accepted_trades": 4,
+        "execution_filter.cost_gate": 279,
+        "execution_filter.executed": 4,
+        "signal_candidates": 283,
+        "signal_filter.recovery_confirmation": 430,
+        "signal_filter.signal_pass": 283,
+        "signal_filter.sweep_low": 51205
+      },
+      "family": "sweep_reversal",
+      "selected_variant": "SR04",
+      "test_start_ms": 1704067200000
+    },
+    {
+      "counts": {},
+      "family": "sweep_reversal",
+      "selected_variant": null,
+      "test_start_ms": 1719792000000
+    },
+    {
+      "counts": {},
+      "family": "sweep_reversal",
+      "selected_variant": null,
+      "test_start_ms": 1735689600000
+    },
+    {
+      "counts": {},
+      "family": "sweep_reversal",
+      "selected_variant": null,
+      "test_start_ms": 1751328000000
+    },
+    {
+      "counts": {},
+      "family": "sweep_reversal",
+      "selected_variant": null,
+      "test_start_ms": 1767225600000
+    },
+    {
+      "counts": {},
+      "family": "trend_pullback",
+      "selected_variant": null,
+      "test_start_ms": 1672531200000
+    },
+    {
+      "counts": {},
+      "family": "trend_pullback",
+      "selected_variant": null,
+      "test_start_ms": 1688169600000
+    },
+    {
+      "counts": {},
+      "family": "trend_pullback",
+      "selected_variant": null,
+      "test_start_ms": 1704067200000
+    },
+    {
+      "counts": {},
+      "family": "trend_pullback",
+      "selected_variant": null,
+      "test_start_ms": 1719792000000
+    },
+    {
+      "counts": {},
+      "family": "trend_pullback",
+      "selected_variant": null,
+      "test_start_ms": 1735689600000
+    },
+    {
+      "counts": {},
+      "family": "trend_pullback",
+      "selected_variant": null,
+      "test_start_ms": 1751328000000
+    },
+    {
+      "counts": {},
+      "family": "trend_pullback",
+      "selected_variant": null,
+      "test_start_ms": 1767225600000
+    },
+    {
+      "counts": {},
+      "family": "volatility_breakout",
+      "selected_variant": null,
+      "test_start_ms": 1672531200000
+    },
+    {
+      "counts": {},
+      "family": "volatility_breakout",
+      "selected_variant": null,
+      "test_start_ms": 1688169600000
+    },
+    {
+      "counts": {},
+      "family": "volatility_breakout",
+      "selected_variant": null,
+      "test_start_ms": 1704067200000
+    },
+    {
+      "counts": {},
+      "family": "volatility_breakout",
+      "selected_variant": null,
+      "test_start_ms": 1719792000000
+    },
+    {
+      "counts": {},
+      "family": "volatility_breakout",
+      "selected_variant": null,
+      "test_start_ms": 1735689600000
+    },
+    {
+      "counts": {},
+      "family": "volatility_breakout",
+      "selected_variant": null,
+      "test_start_ms": 1751328000000
+    },
+    {
+      "counts": {},
+      "family": "volatility_breakout",
+      "selected_variant": null,
+      "test_start_ms": 1767225600000
+    }
+  ],
+  "protected_holdout_accessed": false,
+  "research_version": "V2 only",
+  "schema": "alphalens.v2-filter-rejection-audit.v1",
+  "scope": "selected walk-forward test path; first blocking reason per selected test-window candle"
+}

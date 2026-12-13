@@ -1,0 +1,88 @@
+# AlphaLens Autonomous Research Decisions
+
+## 2026-12-11 — Autonomous guide execution
+
+- Locked the guide's scope: BTCUSDT spot, long-only, advisory-only, completed
+  5-minute signals, one open signal, no AWS during research.
+- Preserved the November 2026 holdout and did not inspect its contents.
+- Kept `spot_long_hypothesis_v1` unchanged after its documented failure.
+- Acquired Binance public 1-minute and 5-minute development archives for
+  January 2021 through October 2026.
+- Treated any missing 1-minute or 5-minute candle inside a downloaded archive
+  as a data-quality failure rather than filling, interpolating, or silently
+  dropping the interval.
+- Stopped before V2 protocol freezing and strategy backtesting because the
+  guide explicitly requires an inconclusive report when research data fails
+  quality checks.
+- Did not use AWS, exchange credentials, order integration, deployment, or
+  real money.
+
+## 2026-12-11 — Amendment 1 resumed Phase 2 and completed development run
+
+- Read Amendment 1 and kept November 2026 sealed. No November archive or
+  timestamp was read by the development runner.
+- Cross-checked all seven 1-minute gaps and their corresponding 5-minute gaps
+  against Binance spot REST. All were absent from REST and were treated as
+  source outages; no candles were filled, interpolated, substituted, or
+  skipped by future-aware logic.
+- Recorded the gap policy in the frozen `SPOT_LONG_PROTOCOL_V2.md` and
+  committed it before the V2 result.
+- Executed all 24 pre-registered variants in the chronological 24-month-train
+  / 6-month-test walk-forward. No family passed the acceptance gate.
+- Ran six focused guard/execution tests and a byte-identical clean rerun.
+- Did not open the holdout, deploy, activate a model, connect an exchange, or
+  place an order. Research stops with a well-evidenced development FAIL.
+
+## 2026-12-11 — V3 directional-probability cycle
+
+- Started a new pre-registered cycle rather than retuning V2 after its result.
+- Evaluated six causal multi-horizon candidates: logistic regression and
+  histogram gradient boosting at 1-hour, 4-hour, and 24-hour horizons.
+- Used a fixed 0.60 probability threshold for abstention and retained all V2
+  execution, cost, delay, tax, and drawdown rules.
+- The logistic candidate produced positive preliminary economics on 23 test
+  trades, but failed the mandatory 200-trade evidence requirement. The
+  gradient-boosting candidate produced only 2 test trades.
+- A clean V3 rerun was byte-identical. November stayed sealed and no candidate
+  was promoted or deployed.
+
+## 2026-12-11 — V4 fresh validation
+
+- Pre-registered a fresh evaluation on July–October 2026, which had not been
+  used by V2 or V3; November remained protected.
+- Tested all nine fixed logistic probability candidates across three horizons
+  and thresholds 0.50, 0.55, and 0.60.
+- All nine produced zero executable trades after the real entry, cost, and
+  one-open-signal rules. No candidate was eligible for holdout access.
+
+## 2026-12-11 — Final reporting boundary
+
+- V3 and V4 are explicitly classified as exploratory work outside the
+  guide-defined V2 run; neither is an approval or production artifact.
+- Added a V2-only selected-test-path filter-rejection audit. The dominant
+  rejection was the fixed cost gate: 671 of 678 processed signal candidates;
+  seven trades executed.
+- Stopped all further research-version execution. November remains sealed and
+  nothing is deployed.
+
+## 2026-12-13 — Separate short-side track
+
+- Added and froze a separate mirrored short protocol; long-side results were
+  not changed.
+- Tested mirrored trend pullback, volatility breakout, and sweep-reversal
+  families under the same costs, delays, and acceptance gates.
+- Trend and sweep produced no executable test trades; volatility breakout
+  produced two losing trades. No short candidate passed.
+- Kept the product signals-only. No margin/futures venue, exchange key, order
+  path, short signal, or deployment was activated. November stayed sealed.
+
+## 2026-12-13 — Intraday trading reference
+
+- Added `research/INTRADAY_TRADING_REFERENCE.md` as an engineering reference
+  for candle semantics, long/short direction, execution costs, sizing, model
+  validation, alerts, and fail-closed operation.
+- The reference explicitly preserves the five-minute chart interval as an
+  observation interval rather than a five-minute target deadline.
+- It does not claim permanent model training or trading expertise, and it does
+  not change any acceptance gate, reopen November, approve a model, or enable
+  exchange execution.

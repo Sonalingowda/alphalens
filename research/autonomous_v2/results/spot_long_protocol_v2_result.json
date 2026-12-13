@@ -1,0 +1,3528 @@
+{
+  "data": {
+    "five_minute_sha256": "c79b6c3f2b5a787274410da1f64e1e3940d6d63c4ee2de27c09f67e50788d334",
+    "gap_report_sha256": "4fd2993758e33810c4996efa53c470d160d9cf843770b21a25adcc7b29a35083",
+    "one_minute_sha256": "c98810893bb61fcdf436ea9c3818bb097813548eb0f44fe46651b3d828244701",
+    "quality_report_sha256": "e8f1f64be4fc53b6bff83e3440888cdc243841cfebb06b4d5f74d98455fdffab"
+  },
+  "development_only": true,
+  "families": {
+    "sweep_reversal": {
+      "family_passed": false,
+      "folds": [
+        {
+          "delay_5m": {
+            "after_tax_total_r": -1.1661736529125184,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.1661736529125184,
+            "net_expectancy_r": -1.1661736529125184,
+            "net_total_r": -1.1661736529125184,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 1
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 1.239365306475072,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": 1.8014030617370234,
+            "net_total_r": 1.8014030617370234,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 1,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 1,
+            "profit_factor": Infinity,
+            "trades": 1
+          },
+          "normal": {
+            "after_tax_total_r": 0.10744227805093476,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.1660817018053689,
+            "net_expectancy_r": 0.342485297248699,
+            "net_total_r": 0.684970594497398,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 1,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 1,
+            "profit_factor": 1.587412179984389,
+            "trades": 2
+          },
+          "selected_variant": "SR06",
+          "test_end_ms": 1688169600000,
+          "test_start_ms": 1672531200000,
+          "train_start_ms": 1609459200000
+        },
+        {
+          "delay_5m": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0.038428603936026096,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": 0.055855528976782115,
+            "net_total_r": 0.055855528976782115,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 1
+            },
+            "positive_trades": 1,
+            "profit_factor": Infinity,
+            "trades": 1
+          },
+          "normal": {
+            "after_tax_total_r": 0.06815438219216963,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": 0.09906160202350237,
+            "net_total_r": 0.09906160202350237,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 1
+            },
+            "positive_trades": 1,
+            "profit_factor": Infinity,
+            "trades": 1
+          },
+          "selected_variant": "SR04",
+          "test_end_ms": 1704067200000,
+          "test_start_ms": 1688169600000,
+          "train_start_ms": 1625097600000
+        },
+        {
+          "delay_5m": {
+            "after_tax_total_r": -2.3216233235885353,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3216233235885353,
+            "net_expectancy_r": -1.1608116617942676,
+            "net_total_r": -2.3216233235885353,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 2,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 2
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0.9462924608823735,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": 1.375425088491822,
+            "net_total_r": 1.375425088491822,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 1
+            },
+            "positive_trades": 1,
+            "profit_factor": Infinity,
+            "trades": 1
+          },
+          "normal": {
+            "after_tax_total_r": -2.4970437259969405,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 3.47418485487681,
+            "net_expectancy_r": -0.5134803965390173,
+            "net_total_r": -2.0539215861560693,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 1
+            },
+            "positive_trades": 1,
+            "profit_factor": 0.4088047493290628,
+            "trades": 4
+          },
+          "selected_variant": "SR04",
+          "test_end_ms": 1719792000000,
+          "test_start_ms": 1704067200000,
+          "train_start_ms": 1640995200000
+        },
+        {
+          "delay_5m": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "normal": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "selected_variant": null,
+          "test_end_ms": 1735689600000,
+          "test_start_ms": 1719792000000,
+          "train_start_ms": 1656633600000
+        },
+        {
+          "delay_5m": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "normal": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "selected_variant": null,
+          "test_end_ms": 1751328000000,
+          "test_start_ms": 1735689600000,
+          "train_start_ms": 1672531200000
+        },
+        {
+          "delay_5m": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "normal": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "selected_variant": null,
+          "test_end_ms": 1767225600000,
+          "test_start_ms": 1751328000000,
+          "train_start_ms": 1688169600000
+        },
+        {
+          "delay_5m": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "normal": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "selected_variant": null,
+          "test_end_ms": 1782864000000,
+          "test_start_ms": 1767225600000,
+          "train_start_ms": 1704067200000
+        }
+      ],
+      "pooled_metrics": {
+        "after_tax_total_r": -2.321447065753836,
+        "bootstrap_lower_bound_r": -1.1589047903101302,
+        "delay_5m": {
+          "after_tax_total_r": -3.4877969765010537,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 3.4877969765010537,
+          "net_expectancy_r": -1.162598992167018,
+          "net_total_r": -3.4877969765010537,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 3,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": 0.0,
+          "trades": 3
+        },
+        "doubled_slippage": {
+          "after_tax_total_r": 2.2240863712934713,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": 1.077561226401876,
+          "net_total_r": 3.2326836792056275,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 1,
+            "TIMEOUT": 2
+          },
+          "positive_trades": 3,
+          "profit_factor": Infinity,
+          "trades": 3
+        },
+        "gap_flagged_trades": 0,
+        "max_drawdown_r": 3.4741848548768095,
+        "net_expectancy_r": -0.18141276994788127,
+        "net_total_r": -1.2698893896351688,
+        "outcomes": {
+          "AMBIGUOUS_STOP_FIRST": 0,
+          "GAP_STOP": 0,
+          "STOP_HIT": 4,
+          "TARGET_HIT": 1,
+          "TIMEOUT": 2
+        },
+        "passes": {
+          "after_tax_positive": false,
+          "bootstrap_lower_bound_above_zero": false,
+          "delay_5m_positive": false,
+          "doubled_slippage_positive": true,
+          "drawdown_at_most_20R": true,
+          "net_expectancy_at_least_0_10R": false,
+          "positive_expectancy_in_two_thirds_years": false,
+          "profit_factor_at_least_1_50": false,
+          "trades_at_least_200": false
+        },
+        "positive_trades": 3,
+        "positive_year_fraction": 0.5,
+        "profit_factor": 0.726332663409934,
+        "trades": 7,
+        "year_expectancy_r": {
+          "2023": 0.2613440655069668,
+          "2024": -0.5134803965390173
+        }
+      },
+      "trades": [
+        {
+          "cost_r": 0.16608170180537143,
+          "entry_price": 27399.99,
+          "entry_timestamp_ms": 1679512200000,
+          "exit_price": 26905.053055674078,
+          "exit_timestamp_ms": 1679514360000,
+          "family": "sweep_reversal",
+          "gap_flag": false,
+          "gross_r": -0.9999999999999974,
+          "hold_bars": 37,
+          "net_r": -1.1660817018053689,
+          "outcome": "STOP_HIT",
+          "signal_timestamp_ms": 1679511900000,
+          "stop_distance": 494.9369443259251,
+          "stop_price": 26905.053055674078,
+          "target_price": 28389.863888651853,
+          "variant": "SR06"
+        },
+        {
+          "cost_r": 0.148947703697231,
+          "entry_price": 26874.01,
+          "entry_timestamp_ms": 1679515500000,
+          "exit_price": 27956.564856486835,
+          "exit_timestamp_ms": 1679583540000,
+          "family": "sweep_reversal",
+          "gap_flag": false,
+          "gross_r": 1.999999999999998,
+          "hold_bars": 1135,
+          "net_r": 1.851052296302767,
+          "outcome": "TARGET_HIT",
+          "signal_timestamp_ms": 1679515200000,
+          "stop_distance": 541.277428243419,
+          "stop_price": 26332.73257175658,
+          "target_price": 27956.564856486835,
+          "variant": "SR06"
+        },
+        {
+          "cost_r": 0.12961821914016072,
+          "entry_price": 25959.94,
+          "entry_timestamp_ms": 1692309000000,
+          "exit_price": 26097.34,
+          "exit_timestamp_ms": 1692395400000,
+          "family": "sweep_reversal",
+          "gap_flag": false,
+          "gross_r": 0.2286798211636631,
+          "hold_bars": 1441,
+          "net_r": 0.09906160202350237,
+          "outcome": "TIMEOUT",
+          "signal_timestamp_ms": 1692308700000,
+          "stop_distance": 600.8400710689122,
+          "stop_price": 25359.099928931086,
+          "target_price": 27161.620142137825,
+          "variant": "SR04"
+        },
+        {
+          "cost_r": 0.1345145406867556,
+          "entry_price": 41883.98,
+          "entry_timestamp_ms": 1704284100000,
+          "exit_price": 43336.32,
+          "exit_timestamp_ms": 1704370500000,
+          "family": "sweep_reversal",
+          "gap_flag": false,
+          "gross_r": 1.5547778094074962,
+          "hold_bars": 1441,
+          "net_r": 1.4202632687207406,
+          "outcome": "TIMEOUT",
+          "signal_timestamp_ms": 1704283800000,
+          "stop_distance": 934.1141809539092,
+          "stop_price": 40949.86581904609,
+          "target_price": 43752.20836190782,
+          "variant": "SR04"
+        },
+        {
+          "cost_r": 0.1639638224172906,
+          "entry_price": 45889.91,
+          "entry_timestamp_ms": 1704835800000,
+          "exit_price": 45050.275207578365,
+          "exit_timestamp_ms": 1704887580000,
+          "family": "sweep_reversal",
+          "gap_flag": false,
+          "gross_r": -1.0000000000000018,
+          "hold_bars": 864,
+          "net_r": -1.1639638224172923,
+          "outcome": "STOP_HIT",
+          "signal_timestamp_ms": 1704835500000,
+          "stop_distance": 839.6347924216374,
+          "stop_price": 45050.275207578365,
+          "target_price": 47569.17958484328,
+          "variant": "SR04"
+        },
+        {
+          "cost_r": 0.1583972003565492,
+          "entry_price": 65385.38,
+          "entry_timestamp_ms": 1709655300000,
+          "exit_price": 64146.998642511004,
+          "exit_timestamp_ms": 1709658420000,
+          "family": "sweep_reversal",
+          "gap_flag": false,
+          "gross_r": -0.9999999999999974,
+          "hold_bars": 53,
+          "net_r": -1.1583972003565466,
+          "outcome": "STOP_HIT",
+          "signal_timestamp_ms": 1709655000000,
+          "stop_distance": 1238.3813574889969,
+          "stop_price": 64146.998642511004,
+          "target_price": 67862.14271497799,
+          "variant": "SR04"
+        },
+        {
+          "cost_r": 0.15182383210297215,
+          "entry_price": 64199.99,
+          "entry_timestamp_ms": 1709658900000,
+          "exit_price": 62931.41465624651,
+          "exit_timestamp_ms": 1709666220000,
+          "family": "sweep_reversal",
+          "gap_flag": false,
+          "gross_r": -0.9999999999999986,
+          "hold_bars": 123,
+          "net_r": -1.1518238321029708,
+          "outcome": "STOP_HIT",
+          "signal_timestamp_ms": 1709658600000,
+          "stop_distance": 1268.5753437534895,
+          "stop_price": 62931.41465624651,
+          "target_price": 66737.14068750698,
+          "variant": "SR04"
+        }
+      ],
+      "variant_diagnostics": {
+        "2023": {
+          "SR01": {
+            "after_tax_total_r": -13.661007087224512,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 14.979959413468976,
+            "net_expectancy_r": -0.539562284537283,
+            "net_total_r": -11.330807975282944,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 16,
+              "TARGET_HIT": 4,
+              "TIMEOUT": 1
+            },
+            "positive_trades": 5,
+            "profit_factor": 0.397278047931278,
+            "trades": 21
+          },
+          "SR02": {
+            "after_tax_total_r": -19.541334923634945,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 15.851150355899001,
+            "net_expectancy_r": -0.2382429057123718,
+            "net_total_r": -11.435659474193846,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 32,
+              "TARGET_HIT": 14,
+              "TIMEOUT": 2
+            },
+            "positive_trades": 15,
+            "profit_factor": 0.6943594617313801,
+            "trades": 48
+          },
+          "SR03": {
+            "after_tax_total_r": -13.656763455748688,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 13.13181935121197,
+            "net_expectancy_r": -0.5395436328321404,
+            "net_total_r": -11.330416289474947,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 16,
+              "TARGET_HIT": 4,
+              "TIMEOUT": 1
+            },
+            "positive_trades": 5,
+            "profit_factor": 0.39689024158902986,
+            "trades": 21
+          },
+          "SR04": {
+            "after_tax_total_r": -17.10947008525553,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 13.40848631004931,
+            "net_expectancy_r": -0.1957326735072905,
+            "net_total_r": -9.003702981335364,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 30,
+              "TARGET_HIT": 14,
+              "TIMEOUT": 2
+            },
+            "positive_trades": 15,
+            "profit_factor": 0.7426316726355107,
+            "trades": 46
+          },
+          "SR05": {
+            "after_tax_total_r": -13.661007087224512,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 14.979959413468976,
+            "net_expectancy_r": -0.539562284537283,
+            "net_total_r": -11.330807975282944,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 16,
+              "TARGET_HIT": 4,
+              "TIMEOUT": 1
+            },
+            "positive_trades": 5,
+            "profit_factor": 0.397278047931278,
+            "trades": 21
+          },
+          "SR06": {
+            "after_tax_total_r": -19.639077698126382,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 14.678290411522035,
+            "net_expectancy_r": -0.26320670727582357,
+            "net_total_r": -12.107508534687884,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 31,
+              "TARGET_HIT": 13,
+              "TIMEOUT": 2
+            },
+            "positive_trades": 14,
+            "profit_factor": 0.6659735334784903,
+            "trades": 46
+          },
+          "SR07": {
+            "after_tax_total_r": -13.656763455748688,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 13.13181935121197,
+            "net_expectancy_r": -0.5395436328321404,
+            "net_total_r": -11.330416289474947,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 16,
+              "TARGET_HIT": 4,
+              "TIMEOUT": 1
+            },
+            "positive_trades": 5,
+            "profit_factor": 0.39689024158902986,
+            "trades": 21
+          },
+          "SR08": {
+            "after_tax_total_r": -17.210130265434398,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 12.238543771359767,
+            "net_expectancy_r": -0.2199652147162915,
+            "net_total_r": -9.678469447516825,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 29,
+              "TARGET_HIT": 13,
+              "TIMEOUT": 2
+            },
+            "positive_trades": 14,
+            "profit_factor": 0.7138106129327875,
+            "trades": 44
+          }
+        },
+        "2024": {
+          "SR01": {
+            "after_tax_total_r": 0.5363062077650667,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 6.983198653961654,
+            "net_expectancy_r": 0.3288595188712576,
+            "net_total_r": 3.9463142264550912,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 6,
+              "TARGET_HIT": 6,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 6,
+            "profit_factor": 1.5651155612215468,
+            "trades": 12
+          },
+          "SR02": {
+            "after_tax_total_r": -3.928854335282801,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 6.796232463182555,
+            "net_expectancy_r": 0.000692143943128057,
+            "net_total_r": 0.013150734919433082,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 11,
+              "TARGET_HIT": 6,
+              "TIMEOUT": 2
+            },
+            "positive_trades": 8,
+            "profit_factor": 1.001041932798795,
+            "trades": 19
+          },
+          "SR03": {
+            "after_tax_total_r": -3.161722234762636,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 8.14972701483426,
+            "net_expectancy_r": -0.08179273336870332,
+            "net_total_r": -0.8997200670557366,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 7,
+              "TARGET_HIT": 4,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 4,
+            "profit_factor": 0.8896012019276163,
+            "trades": 11
+          },
+          "SR04": {
+            "after_tax_total_r": -5.222490625046961,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 6.796232463182555,
+            "net_expectancy_r": -0.10380319886256993,
+            "net_total_r": -1.8684575795262588,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 11,
+              "TARGET_HIT": 5,
+              "TIMEOUT": 2
+            },
+            "positive_trades": 7,
+            "profit_factor": 0.8519278695774322,
+            "trades": 18
+          },
+          "SR05": {
+            "after_tax_total_r": 0.5363062077650667,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 6.983198653961654,
+            "net_expectancy_r": 0.3288595188712576,
+            "net_total_r": 3.9463142264550912,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 6,
+              "TARGET_HIT": 6,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 6,
+            "profit_factor": 1.5651155612215468,
+            "trades": 12
+          },
+          "SR06": {
+            "after_tax_total_r": -1.7244325922380703,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 6.796232463182555,
+            "net_expectancy_r": 0.10956441279743788,
+            "net_total_r": 1.6434661919615683,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 8,
+              "TARGET_HIT": 5,
+              "TIMEOUT": 2
+            },
+            "positive_trades": 7,
+            "profit_factor": 1.1795925702381456,
+            "trades": 15
+          },
+          "SR07": {
+            "after_tax_total_r": -3.161722234762636,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 8.14972701483426,
+            "net_expectancy_r": -0.08179273336870332,
+            "net_total_r": -0.8997200670557366,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 7,
+              "TARGET_HIT": 4,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 4,
+            "profit_factor": 0.8896012019276163,
+            "trades": 11
+          },
+          "SR08": {
+            "after_tax_total_r": -3.020986287689653,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 6.796232463182555,
+            "net_expectancy_r": -0.017218537726538998,
+            "net_total_r": -0.24105952817154597,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 8,
+              "TARGET_HIT": 4,
+              "TIMEOUT": 2
+            },
+            "positive_trades": 6,
+            "profit_factor": 0.973657809052311,
+            "trades": 14
+          }
+        },
+        "2025": {
+          "SR01": {
+            "after_tax_total_r": 3.7699514136436223,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": 1.8265268476955534,
+            "net_total_r": 5.47958054308666,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 3,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 3,
+            "profit_factor": Infinity,
+            "trades": 3
+          },
+          "SR02": {
+            "after_tax_total_r": -4.583588545465606,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 5.722062040620641,
+            "net_expectancy_r": -0.18380827553061094,
+            "net_total_r": -2.3895075818979423,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 8,
+              "TARGET_HIT": 3,
+              "TIMEOUT": 2
+            },
+            "positive_trades": 5,
+            "profit_factor": 0.7463857304453709,
+            "trades": 13
+          },
+          "SR03": {
+            "after_tax_total_r": 2.509702214985444,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": 1.823911493448724,
+            "net_total_r": 3.647822986897448,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 2,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 2,
+            "profit_factor": Infinity,
+            "trades": 2
+          },
+          "SR04": {
+            "after_tax_total_r": -4.682839063060314,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 6.406062638087841,
+            "net_expectancy_r": -0.27940983448774015,
+            "net_total_r": -3.0735081793651418,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 7,
+              "TARGET_HIT": 2,
+              "TIMEOUT": 2
+            },
+            "positive_trades": 4,
+            "profit_factor": 0.6266217118182806,
+            "trades": 11
+          },
+          "SR05": {
+            "after_tax_total_r": 3.7699514136436223,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": 1.8265268476955534,
+            "net_total_r": 5.47958054308666,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 3,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 3,
+            "profit_factor": Infinity,
+            "trades": 3
+          },
+          "SR06": {
+            "after_tax_total_r": -1.1094036905887967,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 4.1216953528857365,
+            "net_expectancy_r": 0.10846772729788674,
+            "net_total_r": 1.0846772729788674,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 5,
+              "TARGET_HIT": 3,
+              "TIMEOUT": 2
+            },
+            "positive_trades": 5,
+            "profit_factor": 1.1823712358162335,
+            "trades": 10
+          },
+          "SR07": {
+            "after_tax_total_r": 2.509702214985444,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": 1.823911493448724,
+            "net_total_r": 3.647822986897448,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 2,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 2,
+            "profit_factor": Infinity,
+            "trades": 2
+          },
+          "SR08": {
+            "after_tax_total_r": -1.2086542081835048,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.931877783211031,
+            "net_expectancy_r": 0.05008458443895847,
+            "net_total_r": 0.40067667551166775,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 4,
+              "TARGET_HIT": 2,
+              "TIMEOUT": 2
+            },
+            "positive_trades": 4,
+            "profit_factor": 1.0842211537228668,
+            "trades": 8
+          }
+        },
+        "2026": {
+          "SR01": {
+            "after_tax_total_r": 1.3944642530342553,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.118390273633942,
+            "net_expectancy_r": 0.8446715205465335,
+            "net_total_r": 2.5340145616396006,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 2,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 2,
+            "profit_factor": 3.2657694915442397,
+            "trades": 3
+          },
+          "SR02": {
+            "after_tax_total_r": -4.240937006540232,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 5.722062040620642,
+            "net_expectancy_r": -0.1454975041838562,
+            "net_total_r": -1.8914675543901307,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 8,
+              "TARGET_HIT": 3,
+              "TIMEOUT": 2
+            },
+            "positive_trades": 5,
+            "profit_factor": 0.7992460179549152,
+            "trades": 13
+          },
+          "SR03": {
+            "after_tax_total_r": 0.13421505437607695,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.1183902736339422,
+            "net_expectancy_r": 0.351128502725194,
+            "net_total_r": 0.702257005450388,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 1,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 1,
+            "profit_factor": 1.6279176616661477,
+            "trades": 2
+          },
+          "SR04": {
+            "after_tax_total_r": -4.34018752413494,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 6.406062638087841,
+            "net_expectancy_r": -0.23413346835066637,
+            "net_total_r": -2.57546815185733,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 7,
+              "TARGET_HIT": 2,
+              "TIMEOUT": 2
+            },
+            "positive_trades": 4,
+            "profit_factor": 0.6871249940822811,
+            "trades": 11
+          },
+          "SR05": {
+            "after_tax_total_r": 1.3944642530342553,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.118390273633942,
+            "net_expectancy_r": 0.8446715205465335,
+            "net_total_r": 2.5340145616396006,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 2,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 2,
+            "profit_factor": 3.2657694915442397,
+            "trades": 3
+          },
+          "SR06": {
+            "after_tax_total_r": -0.7667521516634221,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 4.1216953528857365,
+            "net_expectancy_r": 0.15827173004866799,
+            "net_total_r": 1.58271730048668,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 5,
+              "TARGET_HIT": 3,
+              "TIMEOUT": 2
+            },
+            "positive_trades": 5,
+            "profit_factor": 1.2661087470236987,
+            "trades": 10
+          },
+          "SR07": {
+            "after_tax_total_r": 0.13421505437607695,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.1183902736339422,
+            "net_expectancy_r": 0.351128502725194,
+            "net_total_r": 0.702257005450388,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 1,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 1,
+            "profit_factor": 1.6279176616661477,
+            "trades": 2
+          },
+          "SR08": {
+            "after_tax_total_r": -0.8660026692581302,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.931877783211031,
+            "net_expectancy_r": 0.11233958787743498,
+            "net_total_r": 0.8987167030194798,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 4,
+              "TARGET_HIT": 2,
+              "TIMEOUT": 2
+            },
+            "positive_trades": 4,
+            "profit_factor": 1.1889078207551105,
+            "trades": 8
+          }
+        }
+      }
+    },
+    "trend_pullback": {
+      "family_passed": false,
+      "folds": [
+        {
+          "delay_5m": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "normal": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "selected_variant": null,
+          "test_end_ms": 1688169600000,
+          "test_start_ms": 1672531200000,
+          "train_start_ms": 1609459200000
+        },
+        {
+          "delay_5m": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "normal": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "selected_variant": null,
+          "test_end_ms": 1704067200000,
+          "test_start_ms": 1688169600000,
+          "train_start_ms": 1625097600000
+        },
+        {
+          "delay_5m": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "normal": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "selected_variant": null,
+          "test_end_ms": 1719792000000,
+          "test_start_ms": 1704067200000,
+          "train_start_ms": 1640995200000
+        },
+        {
+          "delay_5m": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "normal": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "selected_variant": null,
+          "test_end_ms": 1735689600000,
+          "test_start_ms": 1719792000000,
+          "train_start_ms": 1656633600000
+        },
+        {
+          "delay_5m": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "normal": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "selected_variant": null,
+          "test_end_ms": 1751328000000,
+          "test_start_ms": 1735689600000,
+          "train_start_ms": 1672531200000
+        },
+        {
+          "delay_5m": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "normal": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "selected_variant": null,
+          "test_end_ms": 1767225600000,
+          "test_start_ms": 1751328000000,
+          "train_start_ms": 1688169600000
+        },
+        {
+          "delay_5m": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "normal": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "selected_variant": null,
+          "test_end_ms": 1782864000000,
+          "test_start_ms": 1767225600000,
+          "train_start_ms": 1704067200000
+        }
+      ],
+      "pooled_metrics": {
+        "after_tax_total_r": 0,
+        "bootstrap_lower_bound_r": NaN,
+        "delay_5m": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": NaN,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": Infinity,
+          "trades": 0
+        },
+        "doubled_slippage": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": NaN,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": Infinity,
+          "trades": 0
+        },
+        "gap_flagged_trades": 0,
+        "max_drawdown_r": 0.0,
+        "net_expectancy_r": NaN,
+        "net_total_r": 0,
+        "outcomes": {
+          "AMBIGUOUS_STOP_FIRST": 0,
+          "GAP_STOP": 0,
+          "STOP_HIT": 0,
+          "TARGET_HIT": 0,
+          "TIMEOUT": 0
+        },
+        "passes": {
+          "after_tax_positive": false,
+          "bootstrap_lower_bound_above_zero": false,
+          "delay_5m_positive": false,
+          "doubled_slippage_positive": false,
+          "drawdown_at_most_20R": true,
+          "net_expectancy_at_least_0_10R": false,
+          "positive_expectancy_in_two_thirds_years": false,
+          "profit_factor_at_least_1_50": true,
+          "trades_at_least_200": false
+        },
+        "positive_trades": 0,
+        "positive_year_fraction": 0.0,
+        "profit_factor": Infinity,
+        "trades": 0,
+        "year_expectancy_r": {}
+      },
+      "trades": [],
+      "variant_diagnostics": {
+        "2023": {
+          "TP01": {
+            "after_tax_total_r": -1.1994297467449524,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.1994297467449524,
+            "net_expectancy_r": -1.1994297467449524,
+            "net_total_r": -1.1994297467449524,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 1
+          },
+          "TP02": {
+            "after_tax_total_r": -1.1994297467449524,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.1994297467449524,
+            "net_expectancy_r": -1.1994297467449524,
+            "net_total_r": -1.1994297467449524,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 1
+          },
+          "TP03": {
+            "after_tax_total_r": -1.1994297467449524,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.1994297467449524,
+            "net_expectancy_r": -1.1994297467449524,
+            "net_total_r": -1.1994297467449524,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 1
+          },
+          "TP04": {
+            "after_tax_total_r": -1.1994297467449524,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.1994297467449524,
+            "net_expectancy_r": -1.1994297467449524,
+            "net_total_r": -1.1994297467449524,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 1
+          },
+          "TP05": {
+            "after_tax_total_r": -1.1994297467449524,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.1994297467449524,
+            "net_expectancy_r": -1.1994297467449524,
+            "net_total_r": -1.1994297467449524,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 1
+          },
+          "TP06": {
+            "after_tax_total_r": -1.1994297467449524,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.1994297467449524,
+            "net_expectancy_r": -1.1994297467449524,
+            "net_total_r": -1.1994297467449524,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 1
+          },
+          "TP07": {
+            "after_tax_total_r": -1.1994297467449524,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.1994297467449524,
+            "net_expectancy_r": -1.1994297467449524,
+            "net_total_r": -1.1994297467449524,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 1
+          },
+          "TP08": {
+            "after_tax_total_r": -1.1994297467449524,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.1994297467449524,
+            "net_expectancy_r": -1.1994297467449524,
+            "net_total_r": -1.1994297467449524,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 1
+          }
+        },
+        "2024": {
+          "TP01": {
+            "after_tax_total_r": 0.13088487153808548,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3554181142447073,
+            "net_expectancy_r": 0.31459859127268686,
+            "net_total_r": 1.2583943650907474,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 2,
+              "TARGET_HIT": 2,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 2,
+            "profit_factor": 1.5342551954918062,
+            "trades": 4
+          },
+          "TP02": {
+            "after_tax_total_r": 0.13088487153808548,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3554181142447073,
+            "net_expectancy_r": 0.31459859127268686,
+            "net_total_r": 1.2583943650907474,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 2,
+              "TARGET_HIT": 2,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 2,
+            "profit_factor": 1.5342551954918062,
+            "trades": 4
+          },
+          "TP03": {
+            "after_tax_total_r": -3.540879973501405,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 3.540879973501405,
+            "net_expectancy_r": -1.1802933245004683,
+            "net_total_r": -3.540879973501405,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 3
+          },
+          "TP04": {
+            "after_tax_total_r": -3.540879973501405,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 3.540879973501405,
+            "net_expectancy_r": -1.1802933245004683,
+            "net_total_r": -3.540879973501405,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 3
+          },
+          "TP05": {
+            "after_tax_total_r": 0.13088487153808548,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3554181142447073,
+            "net_expectancy_r": 0.31459859127268686,
+            "net_total_r": 1.2583943650907474,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 2,
+              "TARGET_HIT": 2,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 2,
+            "profit_factor": 1.5342551954918062,
+            "trades": 4
+          },
+          "TP06": {
+            "after_tax_total_r": 0.13088487153808548,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3554181142447073,
+            "net_expectancy_r": 0.31459859127268686,
+            "net_total_r": 1.2583943650907474,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 2,
+              "TARGET_HIT": 2,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 2,
+            "profit_factor": 1.5342551954918062,
+            "trades": 4
+          },
+          "TP07": {
+            "after_tax_total_r": -3.540879973501405,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 3.540879973501405,
+            "net_expectancy_r": -1.1802933245004683,
+            "net_total_r": -3.540879973501405,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 3
+          },
+          "TP08": {
+            "after_tax_total_r": -3.540879973501405,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 3.540879973501405,
+            "net_expectancy_r": -1.1802933245004683,
+            "net_total_r": -3.540879973501405,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 3
+          }
+        },
+        "2025": {
+          "TP01": {
+            "after_tax_total_r": -1.0115606267463422,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3554181142447073,
+            "net_expectancy_r": 0.023189773361263953,
+            "net_total_r": 0.11594886680631977,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 2,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 2,
+            "profit_factor": 1.0331484813733154,
+            "trades": 5
+          },
+          "TP02": {
+            "after_tax_total_r": -1.0115606267463422,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3554181142447073,
+            "net_expectancy_r": 0.023189773361263953,
+            "net_total_r": 0.11594886680631977,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 2,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 2,
+            "profit_factor": 1.0331484813733154,
+            "trades": 5
+          },
+          "TP03": {
+            "after_tax_total_r": -3.540879973501405,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 3.540879973501405,
+            "net_expectancy_r": -1.1802933245004683,
+            "net_total_r": -3.540879973501405,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 3
+          },
+          "TP04": {
+            "after_tax_total_r": -3.540879973501405,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 3.540879973501405,
+            "net_expectancy_r": -1.1802933245004683,
+            "net_total_r": -3.540879973501405,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 3
+          },
+          "TP05": {
+            "after_tax_total_r": -1.0115606267463422,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3554181142447073,
+            "net_expectancy_r": 0.023189773361263953,
+            "net_total_r": 0.11594886680631977,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 2,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 2,
+            "profit_factor": 1.0331484813733154,
+            "trades": 5
+          },
+          "TP06": {
+            "after_tax_total_r": -1.0115606267463422,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3554181142447073,
+            "net_expectancy_r": 0.023189773361263953,
+            "net_total_r": 0.11594886680631977,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 2,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 2,
+            "profit_factor": 1.0331484813733154,
+            "trades": 5
+          },
+          "TP07": {
+            "after_tax_total_r": -3.540879973501405,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 3.540879973501405,
+            "net_expectancy_r": -1.1802933245004683,
+            "net_total_r": -3.540879973501405,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 3
+          },
+          "TP08": {
+            "after_tax_total_r": -3.540879973501405,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 3.540879973501405,
+            "net_expectancy_r": -1.1802933245004683,
+            "net_total_r": -3.540879973501405,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 3
+          }
+        },
+        "2026": {
+          "TP01": {
+            "after_tax_total_r": -2.256003744773788,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3554181142447073,
+            "net_expectancy_r": -0.4232086837444396,
+            "net_total_r": -1.6928347349777584,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 1,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 1,
+            "profit_factor": 0.5160375239005526,
+            "trades": 4
+          },
+          "TP02": {
+            "after_tax_total_r": -2.256003744773788,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3554181142447073,
+            "net_expectancy_r": -0.4232086837444396,
+            "net_total_r": -1.6928347349777584,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 1,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 1,
+            "profit_factor": 0.5160375239005526,
+            "trades": 4
+          },
+          "TP03": {
+            "after_tax_total_r": -3.540879973501405,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 3.540879973501405,
+            "net_expectancy_r": -1.1802933245004683,
+            "net_total_r": -3.540879973501405,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 3
+          },
+          "TP04": {
+            "after_tax_total_r": -3.540879973501405,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 3.540879973501405,
+            "net_expectancy_r": -1.1802933245004683,
+            "net_total_r": -3.540879973501405,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 3
+          },
+          "TP05": {
+            "after_tax_total_r": -2.256003744773788,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3554181142447073,
+            "net_expectancy_r": -0.4232086837444396,
+            "net_total_r": -1.6928347349777584,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 1,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 1,
+            "profit_factor": 0.5160375239005526,
+            "trades": 4
+          },
+          "TP06": {
+            "after_tax_total_r": -2.256003744773788,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3554181142447073,
+            "net_expectancy_r": -0.4232086837444396,
+            "net_total_r": -1.6928347349777584,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 1,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 1,
+            "profit_factor": 0.5160375239005526,
+            "trades": 4
+          },
+          "TP07": {
+            "after_tax_total_r": -3.540879973501405,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 3.540879973501405,
+            "net_expectancy_r": -1.1802933245004683,
+            "net_total_r": -3.540879973501405,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 3
+          },
+          "TP08": {
+            "after_tax_total_r": -3.540879973501405,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 3.540879973501405,
+            "net_expectancy_r": -1.1802933245004683,
+            "net_total_r": -3.540879973501405,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 3
+          }
+        }
+      }
+    },
+    "volatility_breakout": {
+      "family_passed": false,
+      "folds": [
+        {
+          "delay_5m": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "normal": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "selected_variant": null,
+          "test_end_ms": 1688169600000,
+          "test_start_ms": 1672531200000,
+          "train_start_ms": 1609459200000
+        },
+        {
+          "delay_5m": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "normal": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "selected_variant": null,
+          "test_end_ms": 1704067200000,
+          "test_start_ms": 1688169600000,
+          "train_start_ms": 1625097600000
+        },
+        {
+          "delay_5m": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "normal": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "selected_variant": null,
+          "test_end_ms": 1719792000000,
+          "test_start_ms": 1704067200000,
+          "train_start_ms": 1640995200000
+        },
+        {
+          "delay_5m": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "normal": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "selected_variant": null,
+          "test_end_ms": 1735689600000,
+          "test_start_ms": 1719792000000,
+          "train_start_ms": 1656633600000
+        },
+        {
+          "delay_5m": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "normal": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "selected_variant": null,
+          "test_end_ms": 1751328000000,
+          "test_start_ms": 1735689600000,
+          "train_start_ms": 1672531200000
+        },
+        {
+          "delay_5m": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "normal": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "selected_variant": null,
+          "test_end_ms": 1767225600000,
+          "test_start_ms": 1751328000000,
+          "train_start_ms": 1688169600000
+        },
+        {
+          "delay_5m": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "doubled_slippage": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "normal": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "selected_variant": null,
+          "test_end_ms": 1782864000000,
+          "test_start_ms": 1767225600000,
+          "train_start_ms": 1704067200000
+        }
+      ],
+      "pooled_metrics": {
+        "after_tax_total_r": 0,
+        "bootstrap_lower_bound_r": NaN,
+        "delay_5m": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": NaN,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": Infinity,
+          "trades": 0
+        },
+        "doubled_slippage": {
+          "after_tax_total_r": 0,
+          "gap_flagged_trades": 0,
+          "max_drawdown_r": 0.0,
+          "net_expectancy_r": NaN,
+          "net_total_r": 0,
+          "outcomes": {
+            "AMBIGUOUS_STOP_FIRST": 0,
+            "GAP_STOP": 0,
+            "STOP_HIT": 0,
+            "TARGET_HIT": 0,
+            "TIMEOUT": 0
+          },
+          "positive_trades": 0,
+          "profit_factor": Infinity,
+          "trades": 0
+        },
+        "gap_flagged_trades": 0,
+        "max_drawdown_r": 0.0,
+        "net_expectancy_r": NaN,
+        "net_total_r": 0,
+        "outcomes": {
+          "AMBIGUOUS_STOP_FIRST": 0,
+          "GAP_STOP": 0,
+          "STOP_HIT": 0,
+          "TARGET_HIT": 0,
+          "TIMEOUT": 0
+        },
+        "passes": {
+          "after_tax_positive": false,
+          "bootstrap_lower_bound_above_zero": false,
+          "delay_5m_positive": false,
+          "doubled_slippage_positive": false,
+          "drawdown_at_most_20R": true,
+          "net_expectancy_at_least_0_10R": false,
+          "positive_expectancy_in_two_thirds_years": false,
+          "profit_factor_at_least_1_50": true,
+          "trades_at_least_200": false
+        },
+        "positive_trades": 0,
+        "positive_year_fraction": 0.0,
+        "profit_factor": Infinity,
+        "trades": 0,
+        "year_expectancy_r": {}
+      },
+      "trades": [],
+      "variant_diagnostics": {
+        "2023": {
+          "VB01": {
+            "after_tax_total_r": -2.3858699385232134,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3858699385232134,
+            "net_expectancy_r": -1.1929349692616067,
+            "net_total_r": -2.3858699385232134,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 2,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 2
+          },
+          "VB02": {
+            "after_tax_total_r": 0.2854128116748629,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 3.490541318669499,
+            "net_expectancy_r": 0.3175606780993073,
+            "net_total_r": 2.5404854247944586,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 4,
+              "TARGET_HIT": 4,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 4,
+            "profit_factor": 1.5419920294225697,
+            "trades": 8
+          },
+          "VB03": {
+            "after_tax_total_r": -2.3858699385232134,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3858699385232134,
+            "net_expectancy_r": -1.1929349692616067,
+            "net_total_r": -2.3858699385232134,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 2,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 2
+          },
+          "VB04": {
+            "after_tax_total_r": 1.4821829051326856,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 3.490541318669499,
+            "net_expectancy_r": 0.5338936454646116,
+            "net_total_r": 3.7372555182522813,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 4,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 4,
+            "profit_factor": 2.0706807847433883,
+            "trades": 7
+          },
+          "VB05": {
+            "after_tax_total_r": -2.3858699385232134,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3858699385232134,
+            "net_expectancy_r": -1.1929349692616067,
+            "net_total_r": -2.3858699385232134,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 2,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 2
+          },
+          "VB06": {
+            "after_tax_total_r": 3.832475002894469,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.1402492209077155,
+            "net_expectancy_r": 1.2175095232028128,
+            "net_total_r": 6.0875476160140645,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 4,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 4,
+            "profit_factor": 6.338786911135063,
+            "trades": 5
+          },
+          "VB07": {
+            "after_tax_total_r": -2.3858699385232134,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3858699385232134,
+            "net_expectancy_r": -1.1929349692616067,
+            "net_total_r": -2.3858699385232134,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 2,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 2
+          },
+          "VB08": {
+            "after_tax_total_r": 3.832475002894469,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.1402492209077155,
+            "net_expectancy_r": 1.2175095232028128,
+            "net_total_r": 6.0875476160140645,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 4,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 4,
+            "profit_factor": 6.338786911135063,
+            "trades": 5
+          }
+        },
+        "2024": {
+          "VB01": {
+            "after_tax_total_r": -1.198870977312926,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.198870977312926,
+            "net_expectancy_r": -1.198870977312926,
+            "net_total_r": -1.198870977312926,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 1
+          },
+          "VB02": {
+            "after_tax_total_r": 0.17147032199835555,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.364712754008284,
+            "net_expectancy_r": 0.3107201963197144,
+            "net_total_r": 1.8643211779182867,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 3,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 3,
+            "profit_factor": 1.5234676840419707,
+            "trades": 6
+          },
+          "VB03": {
+            "after_tax_total_r": -1.198870977312926,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.198870977312926,
+            "net_expectancy_r": -1.198870977312926,
+            "net_total_r": -1.198870977312926,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 1
+          },
+          "VB04": {
+            "after_tax_total_r": 1.36868899539556,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.364264174068902,
+            "net_expectancy_r": 0.6123079702630984,
+            "net_total_r": 3.0615398513154917,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 2,
+              "TARGET_HIT": 3,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 3,
+            "profit_factor": 2.294922912969821,
+            "trades": 5
+          },
+          "VB05": {
+            "after_tax_total_r": -1.198870977312926,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.198870977312926,
+            "net_expectancy_r": -1.198870977312926,
+            "net_total_r": -1.198870977312926,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 1
+          },
+          "VB06": {
+            "after_tax_total_r": 1.368240415456178,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.364712754008284,
+            "net_expectancy_r": 0.6122182542752219,
+            "net_total_r": 3.0610912713761094,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 2,
+              "TARGET_HIT": 3,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 3,
+            "profit_factor": 2.2944875719841384,
+            "trades": 5
+          },
+          "VB07": {
+            "after_tax_total_r": -1.198870977312926,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.198870977312926,
+            "net_expectancy_r": -1.198870977312926,
+            "net_total_r": -1.198870977312926,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 1
+          },
+          "VB08": {
+            "after_tax_total_r": 1.36868899539556,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.364264174068902,
+            "net_expectancy_r": 0.6123079702630984,
+            "net_total_r": 3.0615398513154917,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 2,
+              "TARGET_HIT": 3,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 3,
+            "profit_factor": 2.294922912969821,
+            "trades": 5
+          }
+        },
+        "2025": {
+          "VB01": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "VB02": {
+            "after_tax_total_r": -3.551098296218812,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 3.551098296218812,
+            "net_expectancy_r": -1.1836994320729373,
+            "net_total_r": -3.551098296218812,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 3,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 3
+          },
+          "VB03": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "VB04": {
+            "after_tax_total_r": -2.3642641740689023,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3642641740689023,
+            "net_expectancy_r": -1.1821320870344512,
+            "net_total_r": -2.3642641740689023,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 2,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 2
+          },
+          "VB05": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "VB06": {
+            "after_tax_total_r": -2.364712754008284,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.364712754008284,
+            "net_expectancy_r": -1.182356377004142,
+            "net_total_r": -2.364712754008284,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 2,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 2
+          },
+          "VB07": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "VB08": {
+            "after_tax_total_r": -2.3642641740689023,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3642641740689023,
+            "net_expectancy_r": -1.1821320870344512,
+            "net_total_r": -2.3642641740689023,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 2,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 2
+          }
+        },
+        "2026": {
+          "VB01": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "VB02": {
+            "after_tax_total_r": -2.3824961040144856,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 2.3824961040144856,
+            "net_expectancy_r": -1.1912480520072428,
+            "net_total_r": -2.3824961040144856,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 2,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 2
+          },
+          "VB03": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "VB04": {
+            "after_tax_total_r": -1.195661981864576,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.195661981864576,
+            "net_expectancy_r": -1.195661981864576,
+            "net_total_r": -1.195661981864576,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 1
+          },
+          "VB05": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "VB06": {
+            "after_tax_total_r": -1.196110561803958,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.196110561803958,
+            "net_expectancy_r": -1.196110561803958,
+            "net_total_r": -1.196110561803958,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 1
+          },
+          "VB07": {
+            "after_tax_total_r": 0,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 0.0,
+            "net_expectancy_r": NaN,
+            "net_total_r": 0,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 0,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": Infinity,
+            "trades": 0
+          },
+          "VB08": {
+            "after_tax_total_r": -1.195661981864576,
+            "gap_flagged_trades": 0,
+            "max_drawdown_r": 1.195661981864576,
+            "net_expectancy_r": -1.195661981864576,
+            "net_total_r": -1.195661981864576,
+            "outcomes": {
+              "AMBIGUOUS_STOP_FIRST": 0,
+              "GAP_STOP": 0,
+              "STOP_HIT": 1,
+              "TARGET_HIT": 0,
+              "TIMEOUT": 0
+            },
+            "positive_trades": 0,
+            "profit_factor": 0.0,
+            "trades": 1
+          }
+        }
+      }
+    }
+  },
+  "git": {
+    "commit": "f66d29ac71dc0cb77ff3f1b0e21ede0d17f33387",
+    "tree": "de3af5d88b66afde659de68224bb7bb6c7fcfee7"
+  },
+  "protected_holdout_accessed": false,
+  "protocol_sha256": "51ea588f9d6fa8a447e013cd67461d801b913b599e951149d04f35854ce0c67b",
+  "schema": "alphalens.autonomous-research-v2.result.v1",
+  "scope": {
+    "direction": "long-only",
+    "signal_timeframe": "5m",
+    "symbol": "BTCUSDT",
+    "venue": "Binance spot"
+  },
+  "variants": [
+    {
+      "family": "trend_pullback",
+      "identifier": "TP01",
+      "params": {
+        "pullback_bars": 3,
+        "pullback_ema": 20,
+        "stop_atr": 1.5,
+        "target_r": 2.0,
+        "trend_fast": 20,
+        "trend_slow": 50
+      }
+    },
+    {
+      "family": "trend_pullback",
+      "identifier": "TP02",
+      "params": {
+        "pullback_bars": 6,
+        "pullback_ema": 20,
+        "stop_atr": 1.5,
+        "target_r": 2.0,
+        "trend_fast": 20,
+        "trend_slow": 50
+      }
+    },
+    {
+      "family": "trend_pullback",
+      "identifier": "TP03",
+      "params": {
+        "pullback_bars": 3,
+        "pullback_ema": 50,
+        "stop_atr": 1.5,
+        "target_r": 2.0,
+        "trend_fast": 20,
+        "trend_slow": 50
+      }
+    },
+    {
+      "family": "trend_pullback",
+      "identifier": "TP04",
+      "params": {
+        "pullback_bars": 6,
+        "pullback_ema": 50,
+        "stop_atr": 1.5,
+        "target_r": 2.0,
+        "trend_fast": 20,
+        "trend_slow": 50
+      }
+    },
+    {
+      "family": "trend_pullback",
+      "identifier": "TP05",
+      "params": {
+        "pullback_bars": 3,
+        "pullback_ema": 20,
+        "stop_atr": 1.5,
+        "target_r": 2.0,
+        "trend_fast": 24,
+        "trend_slow": 72
+      }
+    },
+    {
+      "family": "trend_pullback",
+      "identifier": "TP06",
+      "params": {
+        "pullback_bars": 6,
+        "pullback_ema": 20,
+        "stop_atr": 1.5,
+        "target_r": 2.0,
+        "trend_fast": 24,
+        "trend_slow": 72
+      }
+    },
+    {
+      "family": "trend_pullback",
+      "identifier": "TP07",
+      "params": {
+        "pullback_bars": 3,
+        "pullback_ema": 50,
+        "stop_atr": 1.5,
+        "target_r": 2.0,
+        "trend_fast": 24,
+        "trend_slow": 72
+      }
+    },
+    {
+      "family": "trend_pullback",
+      "identifier": "TP08",
+      "params": {
+        "pullback_bars": 6,
+        "pullback_ema": 50,
+        "stop_atr": 1.5,
+        "target_r": 2.0,
+        "trend_fast": 24,
+        "trend_slow": 72
+      }
+    },
+    {
+      "family": "volatility_breakout",
+      "identifier": "VB01",
+      "params": {
+        "range_bars": 12,
+        "stop_atr": 1.5,
+        "target_r": 2.0,
+        "volume_factor": 1.2
+      }
+    },
+    {
+      "family": "volatility_breakout",
+      "identifier": "VB02",
+      "params": {
+        "range_bars": 12,
+        "stop_atr": 2.0,
+        "target_r": 2.0,
+        "volume_factor": 1.2
+      }
+    },
+    {
+      "family": "volatility_breakout",
+      "identifier": "VB03",
+      "params": {
+        "range_bars": 12,
+        "stop_atr": 1.5,
+        "target_r": 2.0,
+        "volume_factor": 1.5
+      }
+    },
+    {
+      "family": "volatility_breakout",
+      "identifier": "VB04",
+      "params": {
+        "range_bars": 12,
+        "stop_atr": 2.0,
+        "target_r": 2.0,
+        "volume_factor": 1.5
+      }
+    },
+    {
+      "family": "volatility_breakout",
+      "identifier": "VB05",
+      "params": {
+        "range_bars": 24,
+        "stop_atr": 1.5,
+        "target_r": 2.0,
+        "volume_factor": 1.2
+      }
+    },
+    {
+      "family": "volatility_breakout",
+      "identifier": "VB06",
+      "params": {
+        "range_bars": 24,
+        "stop_atr": 2.0,
+        "target_r": 2.0,
+        "volume_factor": 1.2
+      }
+    },
+    {
+      "family": "volatility_breakout",
+      "identifier": "VB07",
+      "params": {
+        "range_bars": 24,
+        "stop_atr": 1.5,
+        "target_r": 2.0,
+        "volume_factor": 1.5
+      }
+    },
+    {
+      "family": "volatility_breakout",
+      "identifier": "VB08",
+      "params": {
+        "range_bars": 24,
+        "stop_atr": 2.0,
+        "target_r": 2.0,
+        "volume_factor": 1.5
+      }
+    },
+    {
+      "family": "sweep_reversal",
+      "identifier": "SR01",
+      "params": {
+        "lookback": 288,
+        "recovery_atr": 0.0,
+        "stop_atr": 1.5,
+        "target_r": 2.0
+      }
+    },
+    {
+      "family": "sweep_reversal",
+      "identifier": "SR02",
+      "params": {
+        "lookback": 288,
+        "recovery_atr": 0.0,
+        "stop_atr": 2.0,
+        "target_r": 2.0
+      }
+    },
+    {
+      "family": "sweep_reversal",
+      "identifier": "SR03",
+      "params": {
+        "lookback": 288,
+        "recovery_atr": 0.25,
+        "stop_atr": 1.5,
+        "target_r": 2.0
+      }
+    },
+    {
+      "family": "sweep_reversal",
+      "identifier": "SR04",
+      "params": {
+        "lookback": 288,
+        "recovery_atr": 0.25,
+        "stop_atr": 2.0,
+        "target_r": 2.0
+      }
+    },
+    {
+      "family": "sweep_reversal",
+      "identifier": "SR05",
+      "params": {
+        "lookback": 576,
+        "recovery_atr": 0.0,
+        "stop_atr": 1.5,
+        "target_r": 2.0
+      }
+    },
+    {
+      "family": "sweep_reversal",
+      "identifier": "SR06",
+      "params": {
+        "lookback": 576,
+        "recovery_atr": 0.0,
+        "stop_atr": 2.0,
+        "target_r": 2.0
+      }
+    },
+    {
+      "family": "sweep_reversal",
+      "identifier": "SR07",
+      "params": {
+        "lookback": 576,
+        "recovery_atr": 0.25,
+        "stop_atr": 1.5,
+        "target_r": 2.0
+      }
+    },
+    {
+      "family": "sweep_reversal",
+      "identifier": "SR08",
+      "params": {
+        "lookback": 576,
+        "recovery_atr": 0.25,
+        "stop_atr": 2.0,
+        "target_r": 2.0
+      }
+    }
+  ],
+  "windows": [
+    {
+      "label_year": 2023,
+      "test_end_ms": 1688169600000,
+      "test_start_ms": 1672531200000,
+      "train_start_ms": 1609459200000
+    },
+    {
+      "label_year": 2023,
+      "test_end_ms": 1704067200000,
+      "test_start_ms": 1688169600000,
+      "train_start_ms": 1625097600000
+    },
+    {
+      "label_year": 2024,
+      "test_end_ms": 1719792000000,
+      "test_start_ms": 1704067200000,
+      "train_start_ms": 1640995200000
+    },
+    {
+      "label_year": 2024,
+      "test_end_ms": 1735689600000,
+      "test_start_ms": 1719792000000,
+      "train_start_ms": 1656633600000
+    },
+    {
+      "label_year": 2025,
+      "test_end_ms": 1751328000000,
+      "test_start_ms": 1735689600000,
+      "train_start_ms": 1672531200000
+    },
+    {
+      "label_year": 2025,
+      "test_end_ms": 1767225600000,
+      "test_start_ms": 1751328000000,
+      "train_start_ms": 1688169600000
+    },
+    {
+      "label_year": 2026,
+      "test_end_ms": 1782864000000,
+      "test_start_ms": 1767225600000,
+      "train_start_ms": 1704067200000
+    }
+  ]
+}

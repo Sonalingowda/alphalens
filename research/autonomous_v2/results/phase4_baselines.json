@@ -1,0 +1,120 @@
+{
+  "buy_and_hold": [
+    {
+      "gross_return": 0.8421245126730694,
+      "net_return_after_round_trip_cost": 0.8391245126730694,
+      "test_end_ms": 1688169600000,
+      "test_start_ms": 1672531200000,
+      "test_year": 2023
+    },
+    {
+      "gross_return": 0.38762122198123583,
+      "net_return_after_round_trip_cost": 0.38462122198123583,
+      "test_end_ms": 1704067200000,
+      "test_start_ms": 1688169600000,
+      "test_year": 2023
+    },
+    {
+      "gross_return": 0.4845481390175572,
+      "net_return_after_round_trip_cost": 0.4815481390175572,
+      "test_end_ms": 1719792000000,
+      "test_start_ms": 1704067200000,
+      "test_year": 2024
+    },
+    {
+      "gross_return": 0.490728112736871,
+      "net_return_after_round_trip_cost": 0.487728112736871,
+      "test_end_ms": 1735689600000,
+      "test_start_ms": 1719792000000,
+      "test_year": 2024
+    },
+    {
+      "gross_return": 0.1450211592716082,
+      "net_return_after_round_trip_cost": 0.1420211592716082,
+      "test_end_ms": 1751328000000,
+      "test_start_ms": 1735689600000,
+      "test_year": 2025
+    },
+    {
+      "gross_return": -0.18197783576898585,
+      "net_return_after_round_trip_cost": -0.18497783576898585,
+      "test_end_ms": 1767225600000,
+      "test_start_ms": 1751328000000,
+      "test_year": 2025
+    },
+    {
+      "gross_return": -0.3311362548077138,
+      "net_return_after_round_trip_cost": -0.3341362548077138,
+      "test_end_ms": 1782864000000,
+      "test_start_ms": 1767225600000,
+      "test_year": 2026
+    }
+  ],
+  "protected_holdout_accessed": false,
+  "random_long_same_exit_rules": {
+    "sweep_reversal": {
+      "actual_trade_count": 6,
+      "metrics": {
+        "after_tax_total_r": 5.08023605289325,
+        "gap_flagged_trades": 0,
+        "max_drawdown_r": 1.198870977312926,
+        "net_expectancy_r": 1.3212896797032176,
+        "net_total_r": 7.927738078219306,
+        "outcomes": {
+          "AMBIGUOUS_STOP_FIRST": 0,
+          "GAP_STOP": 0,
+          "STOP_HIT": 1,
+          "TARGET_HIT": 5,
+          "TIMEOUT": 0
+        },
+        "positive_trades": 5,
+        "profit_factor": 7.612669943840029,
+        "trades": 6
+      },
+      "requested_trade_count": 7
+    },
+    "trend_pullback": {
+      "actual_trade_count": 0,
+      "metrics": {
+        "after_tax_total_r": 0,
+        "gap_flagged_trades": 0,
+        "max_drawdown_r": 0.0,
+        "net_expectancy_r": null,
+        "net_total_r": 0,
+        "outcomes": {
+          "AMBIGUOUS_STOP_FIRST": 0,
+          "GAP_STOP": 0,
+          "STOP_HIT": 0,
+          "TARGET_HIT": 0,
+          "TIMEOUT": 0
+        },
+        "positive_trades": 0,
+        "profit_factor": null,
+        "trades": 0
+      },
+      "requested_trade_count": 0
+    },
+    "volatility_breakout": {
+      "actual_trade_count": 0,
+      "metrics": {
+        "after_tax_total_r": 0,
+        "gap_flagged_trades": 0,
+        "max_drawdown_r": 0.0,
+        "net_expectancy_r": null,
+        "net_total_r": 0,
+        "outcomes": {
+          "AMBIGUOUS_STOP_FIRST": 0,
+          "GAP_STOP": 0,
+          "STOP_HIT": 0,
+          "TARGET_HIT": 0,
+          "TIMEOUT": 0
+        },
+        "positive_trades": 0,
+        "profit_factor": null,
+        "trades": 0
+      },
+      "requested_trade_count": 0
+    }
+  },
+  "schema": "alphalens.autonomous-research-v2.baselines.v1"
+}

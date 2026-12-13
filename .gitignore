@@ -15,3 +15,9 @@ __pycache__/
 .DS_Store
 dump.rdb
 .vercel
+
+# Research inputs are reproducible source data, not repository artifacts.
+# In particular, never commit the protected holdout to the public remote.
+research/autonomous_v2/raw/
+research/spot_long/development_raw/
+research/spot_long/protected_holdout/
