@@ -103,3 +103,22 @@
   the economic and evidence gates.
 - No candidate was approved. No artifact was packaged, registered, activated,
   deployed, or connected to exchange execution. Runtime remains fail-closed.
+
+## 2026-12-14 — V6–V9 authorized continuation cycles
+
+- Continued only after explicit owner authorization, while preserving every
+  prior result and the unchanged approval gates.
+- V6 expanded the fixed threshold grid and tested an unweighted logistic
+  baseline; it left the same 21-trade HGB path as the strongest result and
+  produced no eligible logistic candidate.
+- V7 tested a fixed ExtraTrees family: 37 trades, -0.056R expectancy, 0.907
+  profit factor, and negative after-tax and doubled-slippage results.
+- V8 tested a fixed regularized XGBoost family: 10 trades, -0.159R expectancy,
+  0.759 profit factor, and negative after-tax and doubled-slippage results.
+- V9 applied chronological Platt calibration to HGB probabilities; no eligible
+  candidate survived selection.
+- No candidate passed. November remained sealed, no model artifact was
+  packaged or activated, and no deployment or exchange execution occurred.
+- Further unbounded algorithm or threshold additions would be algorithm
+  shopping rather than valid confirmation of a model; the current evidence is
+  recorded as FAIL.

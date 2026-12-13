@@ -50,9 +50,9 @@ engine and does not create signals while this gate is closed.
 
 ## Next eligible action
 
-The newly authorized V5 protocol was frozen and executed. It did not produce
-an eligible candidate: the strongest family produced 21 trades and failed the
-minimum-evidence, bootstrap, equal-count random, and calibration gates.
-Until a future explicitly authorized protocol produces enough independent
-evidence to satisfy all gates, keep the model unavailable, keep November
-sealed, and do not deploy or paper-present signals as if they were approved.
+The owner-authorized V5–V9 continuation cycles were executed. None produced an
+eligible candidate. The strongest path produced only 21 trades and failed the
+minimum-evidence, bootstrap, equal-count random, and calibration gates; the
+other fixed families were negative or produced no eligible candidate. Keep the
+model unavailable, keep November sealed, and do not deploy or paper-present
+signals as if they were approved.
