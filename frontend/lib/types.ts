@@ -58,6 +58,34 @@ export type LocalRuntimeStatus = {
   };
 };
 
+export type ResearchStatus = {
+  status: "recorded" | "unavailable";
+  approval_status: "NOT_APPROVED" | string;
+  model_activation: "disabled" | string;
+  sealed_holdout: string;
+  deployment: "none" | string;
+  source: string;
+  approval_report_available: boolean;
+  latest_protocol?: string;
+  latest_result?: {
+    approval_status: string;
+    protected_holdout_accessed: boolean;
+    availability: {
+      historical_spread?: boolean;
+      historical_trades?: boolean;
+      historical_order_book?: boolean;
+      order_flow_used_in_results?: boolean;
+      unavailable_reason?: string;
+    };
+    validation: Record<string, {
+      trades: number | null;
+      net_expectancy_r: number | null;
+      profit_factor: number | null;
+      max_drawdown_r: number | null;
+    }>;
+  };
+};
+
 export type ResourceResponse = {
   api_version: string;
   uptime_seconds: number;

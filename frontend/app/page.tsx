@@ -1,4 +1,4 @@
-import { Activity, Radar, ShieldCheck, TriangleAlert } from "lucide-react";
+import { Activity, BookOpenCheck, Radar, ShieldCheck, TriangleAlert } from "lucide-react";
 
 import { DashboardRail } from "@/components/dashboard/dashboard-rail";
 import { HistoricalOpportunitiesTable } from "@/components/opportunities/historical-opportunities-table";
@@ -7,11 +7,12 @@ import { ApiUnavailable } from "@/components/dashboard/data-states";
 import { PageHeader } from "@/components/dashboard/page-header";
 import { MetricCard } from "@/components/dashboard/metric-card";
 import { Badge } from "@/components/ui/badge";
-import { getLiveMarket, getLocalRuntimeStatus, getMvpHealth, getOpportunities, getOpportunityDetail, getReadiness } from "@/lib/api";
+import { getLiveMarket, getLocalRuntimeStatus, getMvpHealth, getOpportunities, getOpportunityDetail, getReadiness, getResearchStatus } from "@/lib/api";
 import type {
   OpportunityDashboardItem,
   OpportunityFilters as Filters,
   OpportunityPlan,
+  ResearchStatus,
 } from "@/lib/types";
 
 type OpportunityEnrichment = {
@@ -53,6 +54,7 @@ export default async function DashboardPage({
     getLocalRuntimeStatus(),
     getOpportunities(filters, undefined, "history"),
   ]);
+  const research = await getResearchStatus();
   const { enrichments, partialFailures } = await loadOpportunityEnrichments(
     opportunities.ok ? opportunities.data.items : [],
   );
@@ -112,6 +114,7 @@ export default async function DashboardPage({
             icon={TriangleAlert}
           />
           </section>
+          <ResearchGateCard research={research.ok ? research.data : null} />
           {!opportunities.ok ? (
             <ApiUnavailable message={opportunities.error} />
           ) : (
@@ -148,6 +151,36 @@ export default async function DashboardPage({
         />
       </div>
     </>
+  );
+}
+
+function ResearchGateCard({ research }: { research: ResearchStatus | null }) {
+  const latest = research?.latest_result;
+  const validation = latest?.validation ?? {};
+  const measured = Object.entries(validation).filter(([, metrics]) => metrics.trades !== null);
+  const best = measured.sort(([, left], [, right]) => (right.net_expectancy_r ?? -Infinity) - (left.net_expectancy_r ?? -Infinity))[0];
+  return (
+    <section aria-label="Research gate" className="rounded-xl border border-amber-400/20 bg-amber-400/5 p-4">
+      <div className="flex flex-wrap items-start justify-between gap-3">
+        <div className="flex items-start gap-3">
+          <BookOpenCheck className="mt-0.5 size-5 text-amber-300" />
+          <div>
+            <h2 className="font-semibold">Research gate: {research?.approval_status ?? "Unavailable"}</h2>
+            <p className="mt-1 text-sm text-muted-foreground">
+              {research?.sealed_holdout ?? "Evidence status unavailable."} · {research?.deployment ?? "No deployment status"} · no predictive signals are enabled.
+            </p>
+          </div>
+        </div>
+        <Badge variant="outline" className="border-amber-400/30 text-amber-300">Model disabled</Badge>
+      </div>
+      {latest ? (
+        <div className="mt-4 grid gap-3 text-xs sm:grid-cols-3">
+          <div><p className="text-muted-foreground">Latest protocol</p><p className="mt-1 font-mono">{research?.latest_protocol}</p></div>
+          <div><p className="text-muted-foreground">Historical order flow</p><p className="mt-1 font-mono">{latest.availability.historical_order_book ? "Available" : "Unavailable"}</p></div>
+          <div><p className="text-muted-foreground">Best validation family</p><p className="mt-1 font-mono">{best ? `${best[0]} · ${best[1].trades ?? 0} trades` : "No result"}</p></div>
+        </div>
+      ) : null}
+    </section>
   );
 }
 

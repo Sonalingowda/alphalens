@@ -119,6 +119,10 @@ export function getLocalRuntimeStatus(): Promise<ApiResult<LocalRuntimeStatus>> 
   return requestEnvelope<LocalRuntimeStatus>("/api/v1/local-runtime/status");
 }
 
+export function getResearchStatus(): Promise<ApiResult<ResearchStatus>> {
+  return requestEnvelope<ResearchStatus>("/api/v1/research/status");
+}
+
 export function getLiveMarket(
   instrument = "BTCUSDT",
   timeframe = "5m",

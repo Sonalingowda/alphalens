@@ -79,6 +79,49 @@ def _local_runtime_status_payload() -> dict[str, object] | None:
     return payload
 
 
+def _research_status_payload() -> dict[str, object]:
+    """Expose checked-in research evidence without implying model approval."""
+    root = Path(__file__).resolve().parents[2]
+    approval_path = root / "research" / "MODEL_APPROVAL_STATUS.md"
+    v11_path = root / "research" / "autonomous_v2" / "results" / "edge_discovery_v11_result.json"
+    payload: dict[str, object] = {
+        "status": "unavailable",
+        "approval_status": "NOT_APPROVED",
+        "model_activation": "disabled",
+        "sealed_holdout": "November 2026 sealed",
+        "deployment": "none",
+        "source": "checked-in research evidence",
+    }
+    if approval_path.is_file():
+        payload["approval_report_available"] = True
+    else:
+        payload["approval_report_available"] = False
+    if v11_path.is_file():
+        try:
+            result = json.loads(v11_path.read_text())
+        except (OSError, ValueError):
+            result = None
+        if isinstance(result, dict):
+            payload["status"] = "recorded"
+            payload["latest_protocol"] = "V11"
+            payload["latest_result"] = {
+                "approval_status": result.get("approval_status", "NOT_APPROVED"),
+                "protected_holdout_accessed": result.get("protected_holdout_accessed"),
+                "availability": result.get("availability", {}),
+                "validation": {
+                    name: {
+                        "trades": metrics.get("trades"),
+                        "net_expectancy_r": metrics.get("net_expectancy_r"),
+                        "profit_factor": metrics.get("profit_factor"),
+                        "max_drawdown_r": metrics.get("max_drawdown_r"),
+                    }
+                    for name, metrics in result.get("validation", {}).items()
+                    if isinstance(metrics, dict)
+                },
+            }
+    return payload
+
+
 logger = logging.getLogger("alphalens.prediction_api")
 
 settings = load_settings()
@@ -340,14 +383,22 @@ async def local_runtime_status() -> dict[str, object]:
     return {"status": "configured", "worker": payload}
 
 
+@app.get("/api/v1/research/status", include_in_schema=False)
+async def research_status() -> dict[str, object]:
+    """Read-only research gate status from real checked-in evidence."""
+    return _research_status_payload()
+
+
 @app.post("/api/v1/pipeline/run-latest", include_in_schema=False)
 async def pipeline_run_latest() -> dict:
     """Diagnostic: force one pipeline run for the latest BTCUSDT/5m snapshot.
 
     Surfaces the actual outcome or error so production failures are observable
     without log access.  May create a real opportunity if detection triggers.
+    This mutation is restricted to an explicitly local-only development
+    runtime.
     """
-    _require_development_diagnostic()
+    _require_local_mutation_diagnostic()
     from app.market_configuration import get_default_scope
     from app.opportunity_intelligence.repositories import ScopedRepositoryQuery
 
