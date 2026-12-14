@@ -134,3 +134,22 @@
 - The development evidence therefore indicates a missing underlying edge, not
   a software, calibration, or fold-coverage problem. No model was approved;
   November remains sealed and runtime remains fail-closed.
+
+## 2026-12-14 — V11 bounded edge discovery
+
+- Froze `SPOT_LONG_PROTOCOL_V11.md` before execution and used only real Binance
+  spot OHLCV archives from January 2021 through October 2026. November stayed
+  sealed.
+- Added and tested causal candle anatomy, volatility regime, trend structure,
+  support/resistance, breakout/retest, failed-breakout, and volume groups in a
+  fixed ablation sequence.
+- Used real one-minute candles for entry and barrier resolution with the same
+  costs, doubled-slippage stress, five-minute delay, and one-open-signal rule.
+- All validation families failed: the least-negative family was still
+  -0.4543R expectancy with 57 trades and 28.44R drawdown; the failed-breakout
+  reversal family produced zero executable trades.
+- No historical spread, trade-flow, or order-book archive was present. Those
+  inputs were marked unavailable rather than synthesized.
+- No artifact was approved, packaged, activated, deployed, or connected to an
+  exchange. The webapp now exposes this research-gate state directly while
+  continuing to show no predictive signals.

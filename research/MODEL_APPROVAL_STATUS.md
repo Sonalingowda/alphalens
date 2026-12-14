@@ -57,3 +57,14 @@ random-baseline, and calibration gates. This confirms that the current blocker
 is missing trading edge, not insufficient trade count. Keep the model
 unavailable, keep November sealed, and do not deploy or paper-present signals
 as if they were approved.
+
+## V11 edge-discovery result
+
+The bounded V11 protocol added causal candle anatomy, volatility-regime, trend,
+support/resistance, breakout/retest, failed-breakout, and volume groups and ran
+them on real January 2021–October 2026 OHLCV with real one-minute execution
+data. It failed on the 2025–October 2026 validation window: all tested families
+had negative expectancy and failed the economic/risk gates. Historical
+spread/trade/order-book data was unavailable and was not fabricated or used.
+The detailed report is `research/V11_EDGE_DISCOVERY_REPORT.md` and the raw
+evidence is `research/autonomous_v2/results/edge_discovery_v11_result.json`.
